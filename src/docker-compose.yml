@@ -44,6 +44,10 @@ services:
       KC_BOOTSTRAP_ADMIN_PASSWORD: ${KC_BOOTSTRAP_ADMIN_PASSWORD:-admin}
       KC_HTTP_ENABLED: "true"
       KEYCLOAK_IMPORT: /opt/keycloak/data/import/realm-config.json
+      WEB_REDIRECT_URI: ${WEB_REDIRECT_URI:-http://localhost:3000/*}
+      POSTMAN_CALLBACK_URI: ${POSTMAN_CALLBACK_URI:-https://oauth.pstmn.io/v1/callback}
+      WEB_ORIGIN: ${WEB_ORIGIN:-http://localhost:3000}
+      REPORTE_CLIENT_SECRET: ${REPORTE_CLIENT_SECRET:?Define REPORTE_CLIENT_SECRET en .env}
     ports: 
       - 8080:8080 # comenzamos desde 8080 seguridad -> 8080
     volumes:

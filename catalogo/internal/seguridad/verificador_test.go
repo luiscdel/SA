@@ -118,3 +118,61 @@ func TestVerificarExpiracionConAudienciaCorrecta(t *testing.T) {
 		})
 	}
 }
+
+func TestVerificarRechazaFirmaEmisorYExpiracionAusente(t *testing.T) {
+	const emisor = "https://identidad.example/realms/ticketera"
+	const audiencia = "servicio-catalogo"
+
+	llaveConfiable, err := rsa.GenerateKey(rand.Reader, 2048)
+	if err != nil {
+		t.Fatal(err)
+	}
+	otraLlave, err := rsa.GenerateKey(rand.Reader, 2048)
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	verificador, err := NuevoVerificador(emisor, audiencia,
+		func(_ *jwt.Token) (any, error) { return &llaveConfiable.PublicKey, nil })
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	casos := []struct {
+		nombre     string
+		llave      *rsa.PrivateKey
+		emisor     string
+		incluirExp bool
+		errDeseado error
+	}{
+		{"firma incorrecta", otraLlave, emisor, true, jwt.ErrTokenSignatureInvalid},
+		{"emisor incorrecto", llaveConfiable, "https://otro.example", true, jwt.ErrTokenInvalidIssuer},
+		{"sin expiracion", llaveConfiable, emisor, false, jwt.ErrTokenRequiredClaimMissing},
+	}
+
+	for _, caso := range casos {
+		t.Run(caso.nombre, func(t *testing.T) {
+			claims := jwt.MapClaims{
+				"iss":          caso.emisor,
+				"aud":          audiencia,
+				"realm_access": map[string]any{"roles": []string{"comprador"}},
+			}
+			if caso.incluirExp {
+				claims["exp"] = time.Now().Add(5 * time.Minute).Unix()
+			}
+
+			token, err := jwt.NewWithClaims(jwt.SigningMethodRS256, claims).SignedString(caso.llave)
+			if err != nil {
+				t.Fatal(err)
+			}
+
+			roles, err := verificador.Verificar(token)
+			if !errors.Is(err, caso.errDeseado) {
+				t.Fatalf("se esperaba %v, se obtuvo %v", caso.errDeseado, err)
+			}
+			if len(roles) != 0 {
+				t.Fatalf("el verificador devolvió roles para un token rechazado: %v", roles)
+			}
+		})
+	}
+}

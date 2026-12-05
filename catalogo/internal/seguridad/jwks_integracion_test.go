@@ -2,11 +2,8 @@ package seguridad
 
 import (
 	"context"
-	"errors"
 	"os"
 	"testing"
-
-	"github.com/golang-jwt/jwt/v5"
 )
 
 func TestJWKSConTokenRealDeReportes(t *testing.T) {
@@ -27,13 +24,7 @@ func TestJWKSConTokenRealDeReportes(t *testing.T) {
 		t.Fatal(err)
 	}
 
-	roles, err := verificador.Verificar(token)
-	switch {
-	case err == nil:
-		t.Logf("Firma y claims válidos para Catálogo. Roles recibidos: %v", roles)
-	case errors.Is(err, jwt.ErrTokenInvalidAudience):
-		t.Log("Firma verificada. El token de Reportes fue rechazado por audiencia.")
-	default:
-		t.Fatalf("resultado inesperado al verificar el token de Reportes: %v", err)
+	if _, err := verificador.Verificar(token); err != nil {
+		t.Fatalf("el Catálogo debe aceptar el token de servicio-reportes: %v", err)
 	}
 }

@@ -3,6 +3,7 @@
   "enabled": true,
   "sslRequired": "external",
   "revokeRefreshToken": true,
+  "accessTokenLifespan": 300,
   "roles": {
     "realm": [
       {
@@ -61,6 +62,15 @@
       "realmRoles": [
         "organizador"
       ]
+    },
+    { 
+      "username": "service-account-servicio-reportes", 
+      "enabled": true,  
+      "serviceAccountClientId": 
+      "servicio-reportes", 
+      "realmRoles": [
+        "organizador"
+      ] 
     }
   ],
   "defaultDefaultClientScopes": [
@@ -736,10 +746,11 @@
       "directAccessGrantsEnabled": false,
       "serviceAccountsEnabled": false,
       "redirectUris": [
-        "http://localhost:3000/*"
+        "${WEB_REDIRECT_URI:http://localhost:3000/*}",
+        "${POSTMAN_CALLBACK_URI:https://oauth.pstmn.io/v1/callback}"
       ],
       "webOrigins": [
-        "http://localhost:3000"
+        "${WEB_ORIGIN:http://localhost:3000}"
       ],
       "attributes": {
         "pkce.code.challenge.method": "S256",
@@ -762,7 +773,7 @@
       "protocol": "openid-connect",
       "publicClient": false,
       "clientAuthenticatorType": "client-secret",
-      "secret": "wPwWJieX5uAT9Ta9G4Lj9K2IC5wnyEdMa6UTNvSIVfo",
+      "secret": "${REPORTE_CLIENT_SECRET}",
       "standardFlowEnabled": false,
       "implicitFlowEnabled": false,
       "directAccessGrantsEnabled": false,
@@ -774,7 +785,8 @@
         "profile",
         "roles",
         "basic",
-        "email"
+        "email", 
+        "catalogo-audience"
       ]
     },
     {
