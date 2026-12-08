@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "evt-1",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-01-13",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-2",
+    "nombre": "Seminario Facultad de Derecho",
+    "fecha": "2026-03-13",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-3",
+    "nombre": "Festival Auditorio Magno",
+    "fecha": "2026-10-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-4",
+    "nombre": "Congreso USAC",
+    "fecha": "2026-01-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-5",
+    "nombre": "Seminario Biblioteca Central",
+    "fecha": "2026-11-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-6",
+    "nombre": "Seminario Auditorio Magno",
+    "fecha": "2026-11-29",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-7",
+    "nombre": "Congreso Facultad de Derecho",
+    "fecha": "2026-08-18",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-8",
+    "nombre": "Cineforo USAC",
+    "fecha": "2026-03-23",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-9",
+    "nombre": "Torneo Facultad de Humanidades",
+    "fecha": "2026-03-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-10",
+    "nombre": "Cineforo Facultad de Arquitectura",
+    "fecha": "2026-02-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-11",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-06-26",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-12",
+    "nombre": "Cineforo USAC",
+    "fecha": "2026-08-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-13",
+    "nombre": "Jornada Campus Central",
+    "fecha": "2026-02-10",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-14",
+    "nombre": "Hackathon CUM",
+    "fecha": "2026-11-13",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-15",
+    "nombre": "Torneo CUNOC",
+    "fecha": "2026-04-09",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-16",
+    "nombre": "Concierto CUM",
+    "fecha": "2026-04-27",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-17",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-02-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-18",
+    "nombre": "Foro CUM",
+    "fecha": "2026-07-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-19",
+    "nombre": "Torneo Facultad de Derecho",
+    "fecha": "2026-12-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-20",
+    "nombre": "Jornada CUM",
+    "fecha": "2026-11-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-21",
+    "nombre": "Festival Facultad de Medicina",
+    "fecha": "2026-10-01",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-22",
+    "nombre": "Taller Centro Cultural",
+    "fecha": "2026-07-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-23",
+    "nombre": "Jornada CUM",
+    "fecha": "2026-12-19",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-24",
+    "nombre": "Festival Facultad de Arquitectura",
+    "fecha": "2026-01-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-25",
+    "nombre": "Concierto Facultad de Arquitectura",
+    "fecha": "2026-07-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-26",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-06-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-27",
+    "nombre": "Foro Campus Central",
+    "fecha": "2026-11-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-28",
+    "nombre": "Feria Facultad de Medicina",
+    "fecha": "2026-05-07",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-29",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-10-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-30",
+    "nombre": "Exposición Campus Central",
+    "fecha": "2026-07-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-31",
+    "nombre": "Taller Biblioteca Central",
+    "fecha": "2026-09-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-32",
+    "nombre": "Concierto Facultad de Ingeniería",
+    "fecha": "2026-03-20",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-33",
+    "nombre": "Cineforo CUM",
+    "fecha": "2026-08-05",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-34",
+    "nombre": "Congreso Campus Central",
+    "fecha": "2026-11-02",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-35",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-10-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-36",
+    "nombre": "Concierto CUM",
+    "fecha": "2026-02-28",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-37",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-11-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-38",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-03-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-39",
+    "nombre": "Simposio Auditorio Magno",
+    "fecha": "2026-05-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-40",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-09-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-41",
+    "nombre": "Hackathon CUM",
+    "fecha": "2026-06-02",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-42",
+    "nombre": "Charla CUNOC",
+    "fecha": "2026-04-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-43",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-10-04",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-44",
+    "nombre": "Jornada Biblioteca Central",
+    "fecha": "2026-01-01",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-45",
+    "nombre": "Foro USAC",
+    "fecha": "2026-02-27",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-46",
+    "nombre": "Jornada Facultad de Humanidades",
+    "fecha": "2026-05-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-47",
+    "nombre": "Jornada CUNOC",
+    "fecha": "2026-02-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-48",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-09-30",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-49",
+    "nombre": "Taller CUM",
+    "fecha": "2026-09-01",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-50",
+    "nombre": "Taller Facultad de Humanidades",
+    "fecha": "2026-09-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-51",
+    "nombre": "Congreso Facultad de Derecho",
+    "fecha": "2026-10-04",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-52",
+    "nombre": "Simposio Facultad de Derecho",
+    "fecha": "2026-06-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-53",
+    "nombre": "Festival CUM",
+    "fecha": "2026-07-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-54",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-03-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-55",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-01-11",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-56",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-04-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-57",
+    "nombre": "Simposio CUM",
+    "fecha": "2026-01-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-58",
+    "nombre": "Jornada USAC",
+    "fecha": "2026-06-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-59",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-12-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-60",
+    "nombre": "Charla Facultad de Medicina",
+    "fecha": "2026-10-20",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-61",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-07-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-62",
+    "nombre": "Conferencia CUM",
+    "fecha": "2026-08-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-63",
+    "nombre": "Congreso Centro Cultural",
+    "fecha": "2026-01-28",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-64",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-02-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-65",
+    "nombre": "Torneo Facultad de Ingeniería",
+    "fecha": "2026-05-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-66",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-03-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-67",
+    "nombre": "Feria Centro Cultural",
+    "fecha": "2026-05-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-68",
+    "nombre": "Conferencia Centro Cultural",
+    "fecha": "2026-10-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-69",
+    "nombre": "Festival Biblioteca Central",
+    "fecha": "2026-01-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-70",
+    "nombre": "Jornada Facultad de Derecho",
+    "fecha": "2026-03-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-71",
+    "nombre": "Foro Facultad de Derecho",
+    "fecha": "2026-07-25",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-72",
+    "nombre": "Taller Campus Central",
+    "fecha": "2026-01-02",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-73",
+    "nombre": "Feria Centro Cultural",
+    "fecha": "2026-05-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-74",
+    "nombre": "Simposio Biblioteca Central",
+    "fecha": "2026-12-05",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-75",
+    "nombre": "Taller Facultad de Derecho",
+    "fecha": "2026-06-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-76",
+    "nombre": "Concierto CUNOC",
+    "fecha": "2026-10-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-77",
+    "nombre": "Torneo USAC",
+    "fecha": "2026-01-26",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-78",
+    "nombre": "Charla Biblioteca Central",
+    "fecha": "2026-03-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-79",
+    "nombre": "Charla Facultad de Ingeniería",
+    "fecha": "2026-04-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-80",
+    "nombre": "Conferencia CUM",
+    "fecha": "2026-05-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-81",
+    "nombre": "Jornada CUNOC",
+    "fecha": "2026-05-07",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-82",
+    "nombre": "Concierto CUNOC",
+    "fecha": "2026-02-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-83",
+    "nombre": "Exposición CUNOC",
+    "fecha": "2026-09-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-84",
+    "nombre": "Feria Facultad de Derecho",
+    "fecha": "2026-12-09",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-85",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-07-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-86",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-08-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-87",
+    "nombre": "Cineforo Facultad de Ingeniería",
+    "fecha": "2026-01-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-88",
+    "nombre": "Exposición Facultad de Ingeniería",
+    "fecha": "2026-02-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-89",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-03-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-90",
+    "nombre": "Jornada Facultad de Ingeniería",
+    "fecha": "2026-05-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-91",
+    "nombre": "Taller Centro Cultural",
+    "fecha": "2026-10-06",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-92",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-09-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-93",
+    "nombre": "Hackathon Biblioteca Central",
+    "fecha": "2026-06-03",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-94",
+    "nombre": "Conferencia Facultad de Medicina",
+    "fecha": "2026-05-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-95",
+    "nombre": "Conferencia Auditorio Magno",
+    "fecha": "2026-10-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-96",
+    "nombre": "Feria CUNOC",
+    "fecha": "2026-04-18",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-97",
+    "nombre": "Seminario CUM",
+    "fecha": "2026-11-21",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-98",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-05-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-99",
+    "nombre": "Hackathon USAC",
+    "fecha": "2026-02-17",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-100",
+    "nombre": "Hackathon Facultad de Humanidades",
+    "fecha": "2026-01-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-101",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-11-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-102",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-08-15",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-103",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-01-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-104",
+    "nombre": "Jornada Auditorio Magno",
+    "fecha": "2026-03-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-105",
+    "nombre": "Hackathon Facultad de Arquitectura",
+    "fecha": "2026-10-26",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-106",
+    "nombre": "Congreso Facultad de Medicina",
+    "fecha": "2026-01-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-107",
+    "nombre": "Jornada USAC",
+    "fecha": "2026-07-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-108",
+    "nombre": "Seminario CUM",
+    "fecha": "2026-02-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-109",
+    "nombre": "Charla Campus Central",
+    "fecha": "2026-11-14",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-110",
+    "nombre": "Jornada Facultad de Derecho",
+    "fecha": "2026-03-25",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-111",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-07-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-112",
+    "nombre": "Simposio Facultad de Arquitectura",
+    "fecha": "2026-07-30",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-113",
+    "nombre": "Hackathon Auditorio Magno",
+    "fecha": "2026-05-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-114",
+    "nombre": "Cineforo Auditorio Magno",
+    "fecha": "2026-02-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-115",
+    "nombre": "Concierto Centro Cultural",
+    "fecha": "2026-04-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-116",
+    "nombre": "Jornada Centro Cultural",
+    "fecha": "2026-06-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-117",
+    "nombre": "Cineforo Facultad de Derecho",
+    "fecha": "2026-04-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-118",
+    "nombre": "Seminario Campus Central",
+    "fecha": "2026-06-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-119",
+    "nombre": "Conferencia Facultad de Humanidades",
+    "fecha": "2026-06-29",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-120",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-10-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-121",
+    "nombre": "Concierto Facultad de Ingeniería",
+    "fecha": "2026-05-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-122",
+    "nombre": "Feria USAC",
+    "fecha": "2026-02-25",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-123",
+    "nombre": "Torneo Auditorio Magno",
+    "fecha": "2026-06-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-124",
+    "nombre": "Charla Facultad de Ingeniería",
+    "fecha": "2026-07-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-125",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-01-23",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-126",
+    "nombre": "Concierto Biblioteca Central",
+    "fecha": "2026-10-03",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-127",
+    "nombre": "Simposio Auditorio Magno",
+    "fecha": "2026-12-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-128",
+    "nombre": "Congreso Facultad de Ingeniería",
+    "fecha": "2026-12-07",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-129",
+    "nombre": "Exposición Facultad de Arquitectura",
+    "fecha": "2026-12-06",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-130",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-09-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-131",
+    "nombre": "Congreso Facultad de Arquitectura",
+    "fecha": "2026-07-26",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-132",
+    "nombre": "Charla Facultad de Medicina",
+    "fecha": "2026-04-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-133",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-03-31",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-134",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-10-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-135",
+    "nombre": "Feria Facultad de Humanidades",
+    "fecha": "2026-04-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-136",
+    "nombre": "Exposición CUNOC",
+    "fecha": "2026-12-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-137",
+    "nombre": "Foro Centro Cultural",
+    "fecha": "2026-12-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-138",
+    "nombre": "Foro Auditorio Magno",
+    "fecha": "2026-03-28",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-139",
+    "nombre": "Feria Biblioteca Central",
+    "fecha": "2026-12-06",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-140",
+    "nombre": "Torneo Facultad de Ingeniería",
+    "fecha": "2026-05-01",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-141",
+    "nombre": "Seminario Facultad de Derecho",
+    "fecha": "2026-03-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-142",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-11-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-143",
+    "nombre": "Conferencia Centro Cultural",
+    "fecha": "2026-08-01",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-144",
+    "nombre": "Exposición Facultad de Derecho",
+    "fecha": "2026-12-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-145",
+    "nombre": "Congreso Facultad de Derecho",
+    "fecha": "2026-03-17",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-146",
+    "nombre": "Concierto Facultad de Ingeniería",
+    "fecha": "2026-08-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-147",
+    "nombre": "Cineforo Auditorio Magno",
+    "fecha": "2026-09-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-148",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-03-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-149",
+    "nombre": "Cineforo Centro Cultural",
+    "fecha": "2026-12-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-150",
+    "nombre": "Charla CUNOC",
+    "fecha": "2026-06-12",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-151",
+    "nombre": "Jornada Centro Cultural",
+    "fecha": "2026-11-10",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-152",
+    "nombre": "Jornada Biblioteca Central",
+    "fecha": "2026-08-07",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-153",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-03-23",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-154",
+    "nombre": "Foro Centro Cultural",
+    "fecha": "2026-05-13",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-155",
+    "nombre": "Hackathon CUM",
+    "fecha": "2026-05-22",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-156",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-11-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-157",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-05-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-158",
+    "nombre": "Torneo Facultad de Arquitectura",
+    "fecha": "2026-10-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-159",
+    "nombre": "Taller Facultad de Derecho",
+    "fecha": "2026-07-16",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-160",
+    "nombre": "Simposio Facultad de Derecho",
+    "fecha": "2026-02-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-161",
+    "nombre": "Torneo Biblioteca Central",
+    "fecha": "2026-08-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-162",
+    "nombre": "Seminario Campus Central",
+    "fecha": "2026-07-19",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-163",
+    "nombre": "Exposición Auditorio Magno",
+    "fecha": "2026-01-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-164",
+    "nombre": "Cineforo CUNOC",
+    "fecha": "2026-07-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-165",
+    "nombre": "Torneo Facultad de Humanidades",
+    "fecha": "2026-07-19",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-166",
+    "nombre": "Hackathon Campus Central",
+    "fecha": "2026-10-03",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-167",
+    "nombre": "Charla CUNOC",
+    "fecha": "2026-04-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-168",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-09-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-169",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-12-14",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-170",
+    "nombre": "Simposio Facultad de Medicina",
+    "fecha": "2026-08-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-171",
+    "nombre": "Exposición Biblioteca Central",
+    "fecha": "2026-01-14",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-172",
+    "nombre": "Exposición CUNOC",
+    "fecha": "2026-12-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-173",
+    "nombre": "Festival Campus Central",
+    "fecha": "2026-03-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-174",
+    "nombre": "Taller USAC",
+    "fecha": "2026-05-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-175",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-06-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-176",
+    "nombre": "Jornada Campus Central",
+    "fecha": "2026-05-23",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-177",
+    "nombre": "Hackathon Campus Central",
+    "fecha": "2026-05-10",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-178",
+    "nombre": "Foro USAC",
+    "fecha": "2026-10-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-179",
+    "nombre": "Torneo Facultad de Derecho",
+    "fecha": "2026-11-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-180",
+    "nombre": "Festival USAC",
+    "fecha": "2026-01-16",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-181",
+    "nombre": "Seminario USAC",
+    "fecha": "2026-11-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-182",
+    "nombre": "Taller Centro Cultural",
+    "fecha": "2026-12-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-183",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-12-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-184",
+    "nombre": "Torneo Facultad de Medicina",
+    "fecha": "2026-11-07",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-185",
+    "nombre": "Simposio Auditorio Magno",
+    "fecha": "2026-02-28",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-186",
+    "nombre": "Taller Facultad de Humanidades",
+    "fecha": "2026-02-25",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-187",
+    "nombre": "Jornada Facultad de Humanidades",
+    "fecha": "2026-10-22",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-188",
+    "nombre": "Congreso Campus Central",
+    "fecha": "2026-04-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-189",
+    "nombre": "Simposio CUM",
+    "fecha": "2026-05-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-190",
+    "nombre": "Cineforo Facultad de Humanidades",
+    "fecha": "2026-12-17",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-191",
+    "nombre": "Conferencia CUNOC",
+    "fecha": "2026-01-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-192",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-07-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-193",
+    "nombre": "Festival Facultad de Arquitectura",
+    "fecha": "2026-01-07",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-194",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-02-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-195",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-08-24",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-196",
+    "nombre": "Congreso Facultad de Medicina",
+    "fecha": "2026-09-25",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-197",
+    "nombre": "Feria CUNOC",
+    "fecha": "2026-10-03",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-198",
+    "nombre": "Foro Campus Central",
+    "fecha": "2026-10-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-199",
+    "nombre": "Hackathon Facultad de Derecho",
+    "fecha": "2026-02-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-200",
+    "nombre": "Foro Facultad de Derecho",
+    "fecha": "2026-08-26",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-201",
+    "nombre": "Festival Campus Central",
+    "fecha": "2026-06-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-202",
+    "nombre": "Hackathon Facultad de Arquitectura",
+    "fecha": "2026-04-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-203",
+    "nombre": "Torneo Facultad de Humanidades",
+    "fecha": "2026-06-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-204",
+    "nombre": "Exposición Auditorio Magno",
+    "fecha": "2026-05-22",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-205",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-02-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-206",
+    "nombre": "Congreso Centro Cultural",
+    "fecha": "2026-10-12",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-207",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-11-27",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-208",
+    "nombre": "Foro USAC",
+    "fecha": "2026-02-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-209",
+    "nombre": "Congreso Auditorio Magno",
+    "fecha": "2026-05-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-210",
+    "nombre": "Exposición Facultad de Arquitectura",
+    "fecha": "2026-08-31",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-211",
+    "nombre": "Torneo Campus Central",
+    "fecha": "2026-10-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-212",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-05-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-213",
+    "nombre": "Seminario Facultad de Ingeniería",
+    "fecha": "2026-04-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-214",
+    "nombre": "Simposio Biblioteca Central",
+    "fecha": "2026-12-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-215",
+    "nombre": "Seminario Auditorio Magno",
+    "fecha": "2026-09-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-216",
+    "nombre": "Exposición Biblioteca Central",
+    "fecha": "2026-11-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-217",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-06-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-218",
+    "nombre": "Taller Facultad de Humanidades",
+    "fecha": "2026-01-08",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-219",
+    "nombre": "Taller Facultad de Humanidades",
+    "fecha": "2026-01-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-220",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-12-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-221",
+    "nombre": "Festival Centro Cultural",
+    "fecha": "2026-02-22",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-222",
+    "nombre": "Exposición Facultad de Humanidades",
+    "fecha": "2026-08-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-223",
+    "nombre": "Torneo Facultad de Medicina",
+    "fecha": "2026-01-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-224",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-02-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-225",
+    "nombre": "Congreso Centro Cultural",
+    "fecha": "2026-02-07",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-226",
+    "nombre": "Festival USAC",
+    "fecha": "2026-03-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-227",
+    "nombre": "Exposición Facultad de Humanidades",
+    "fecha": "2026-02-13",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-228",
+    "nombre": "Conferencia Biblioteca Central",
+    "fecha": "2026-08-02",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-229",
+    "nombre": "Cineforo CUNOC",
+    "fecha": "2026-04-26",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-230",
+    "nombre": "Congreso Centro Cultural",
+    "fecha": "2026-08-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-231",
+    "nombre": "Exposición Campus Central",
+    "fecha": "2026-06-06",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-232",
+    "nombre": "Concierto CUNOC",
+    "fecha": "2026-02-20",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-233",
+    "nombre": "Seminario CUM",
+    "fecha": "2026-04-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-234",
+    "nombre": "Conferencia Facultad de Medicina",
+    "fecha": "2026-05-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-235",
+    "nombre": "Conferencia Facultad de Medicina",
+    "fecha": "2026-01-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-236",
+    "nombre": "Simposio CUNOC",
+    "fecha": "2026-08-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-237",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-12-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-238",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-02-06",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-239",
+    "nombre": "Jornada Facultad de Humanidades",
+    "fecha": "2026-11-17",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-240",
+    "nombre": "Cineforo Facultad de Derecho",
+    "fecha": "2026-08-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-241",
+    "nombre": "Seminario CUM",
+    "fecha": "2026-03-18",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-242",
+    "nombre": "Hackathon Facultad de Medicina",
+    "fecha": "2026-02-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-243",
+    "nombre": "Cineforo Facultad de Humanidades",
+    "fecha": "2026-11-01",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-244",
+    "nombre": "Exposición Facultad de Humanidades",
+    "fecha": "2026-08-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-245",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-12-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-246",
+    "nombre": "Feria Biblioteca Central",
+    "fecha": "2026-10-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-247",
+    "nombre": "Conferencia CUNOC",
+    "fecha": "2026-01-21",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-248",
+    "nombre": "Simposio Facultad de Arquitectura",
+    "fecha": "2026-11-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-249",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-12-12",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-250",
+    "nombre": "Exposición CUNOC",
+    "fecha": "2026-01-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-251",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-10-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-252",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-08-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-253",
+    "nombre": "Foro Facultad de Humanidades",
+    "fecha": "2026-04-03",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-254",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-09-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-255",
+    "nombre": "Foro Facultad de Arquitectura",
+    "fecha": "2026-07-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-256",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-03-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-257",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-05-28",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-258",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-01-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-259",
+    "nombre": "Torneo Facultad de Humanidades",
+    "fecha": "2026-06-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-260",
+    "nombre": "Cineforo Campus Central",
+    "fecha": "2026-09-21",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-261",
+    "nombre": "Concierto CUM",
+    "fecha": "2026-10-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-262",
+    "nombre": "Concierto Facultad de Derecho",
+    "fecha": "2026-09-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-263",
+    "nombre": "Cineforo Centro Cultural",
+    "fecha": "2026-11-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-264",
+    "nombre": "Concierto Facultad de Derecho",
+    "fecha": "2026-05-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-265",
+    "nombre": "Jornada Facultad de Humanidades",
+    "fecha": "2026-08-13",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-266",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-01-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-267",
+    "nombre": "Exposición Facultad de Derecho",
+    "fecha": "2026-12-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-268",
+    "nombre": "Charla USAC",
+    "fecha": "2026-10-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-269",
+    "nombre": "Seminario Facultad de Ingeniería",
+    "fecha": "2026-08-25",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-270",
+    "nombre": "Festival Facultad de Medicina",
+    "fecha": "2026-09-13",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-271",
+    "nombre": "Feria Biblioteca Central",
+    "fecha": "2026-12-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-272",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-08-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-273",
+    "nombre": "Charla Facultad de Medicina",
+    "fecha": "2026-07-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-274",
+    "nombre": "Exposición Biblioteca Central",
+    "fecha": "2026-03-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-275",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-06-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-276",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-01-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-277",
+    "nombre": "Feria CUNOC",
+    "fecha": "2026-10-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-278",
+    "nombre": "Foro Facultad de Medicina",
+    "fecha": "2026-08-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-279",
+    "nombre": "Torneo Facultad de Arquitectura",
+    "fecha": "2026-10-10",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-280",
+    "nombre": "Congreso Centro Cultural",
+    "fecha": "2026-06-14",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-281",
+    "nombre": "Simposio Facultad de Derecho",
+    "fecha": "2026-10-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-282",
+    "nombre": "Hackathon Campus Central",
+    "fecha": "2026-01-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-283",
+    "nombre": "Foro Auditorio Magno",
+    "fecha": "2026-07-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-284",
+    "nombre": "Festival CUM",
+    "fecha": "2026-03-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-285",
+    "nombre": "Concierto Facultad de Medicina",
+    "fecha": "2026-09-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-286",
+    "nombre": "Torneo Facultad de Ingeniería",
+    "fecha": "2026-08-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-287",
+    "nombre": "Jornada Centro Cultural",
+    "fecha": "2026-01-08",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-288",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-03-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-289",
+    "nombre": "Cineforo Facultad de Humanidades",
+    "fecha": "2026-06-23",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-290",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-02-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-291",
+    "nombre": "Hackathon CUM",
+    "fecha": "2026-10-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-292",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-09-07",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-293",
+    "nombre": "Concierto CUNOC",
+    "fecha": "2026-02-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-294",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-04-27",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-295",
+    "nombre": "Congreso Facultad de Ingeniería",
+    "fecha": "2026-11-21",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-296",
+    "nombre": "Conferencia Centro Cultural",
+    "fecha": "2026-03-27",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-297",
+    "nombre": "Jornada USAC",
+    "fecha": "2026-01-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-298",
+    "nombre": "Concierto Facultad de Humanidades",
+    "fecha": "2026-07-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-299",
+    "nombre": "Taller Facultad de Derecho",
+    "fecha": "2026-09-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-300",
+    "nombre": "Festival Facultad de Medicina",
+    "fecha": "2026-03-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-301",
+    "nombre": "Exposición Campus Central",
+    "fecha": "2026-11-14",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-302",
+    "nombre": "Foro CUNOC",
+    "fecha": "2026-03-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-303",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-08-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-304",
+    "nombre": "Concierto Centro Cultural",
+    "fecha": "2026-05-28",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-305",
+    "nombre": "Taller Facultad de Ingeniería",
+    "fecha": "2026-08-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-306",
+    "nombre": "Exposición Facultad de Humanidades",
+    "fecha": "2026-11-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-307",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-08-22",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-308",
+    "nombre": "Seminario Campus Central",
+    "fecha": "2026-09-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-309",
+    "nombre": "Congreso CUNOC",
+    "fecha": "2026-07-03",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-310",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-01-12",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-311",
+    "nombre": "Festival Campus Central",
+    "fecha": "2026-05-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-312",
+    "nombre": "Hackathon CUM",
+    "fecha": "2026-01-26",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-313",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-05-27",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-314",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-06-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-315",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-05-09",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-316",
+    "nombre": "Simposio CUM",
+    "fecha": "2026-12-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-317",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-11-18",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-318",
+    "nombre": "Feria Centro Cultural",
+    "fecha": "2026-01-18",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-319",
+    "nombre": "Simposio Facultad de Medicina",
+    "fecha": "2026-02-16",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-320",
+    "nombre": "Torneo Auditorio Magno",
+    "fecha": "2026-08-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-321",
+    "nombre": "Taller Biblioteca Central",
+    "fecha": "2026-07-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-322",
+    "nombre": "Jornada Facultad de Humanidades",
+    "fecha": "2026-03-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-323",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-06-01",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-324",
+    "nombre": "Torneo Facultad de Ingeniería",
+    "fecha": "2026-08-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-325",
+    "nombre": "Taller Facultad de Derecho",
+    "fecha": "2026-12-13",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-326",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-07-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-327",
+    "nombre": "Congreso USAC",
+    "fecha": "2026-05-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-328",
+    "nombre": "Foro Facultad de Arquitectura",
+    "fecha": "2026-12-11",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-329",
+    "nombre": "Feria CUNOC",
+    "fecha": "2026-07-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-330",
+    "nombre": "Torneo Facultad de Ingeniería",
+    "fecha": "2026-12-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-331",
+    "nombre": "Concierto CUNOC",
+    "fecha": "2026-10-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-332",
+    "nombre": "Exposición Facultad de Derecho",
+    "fecha": "2026-11-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-333",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-12-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-334",
+    "nombre": "Congreso Facultad de Ingeniería",
+    "fecha": "2026-03-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-335",
+    "nombre": "Concierto Facultad de Humanidades",
+    "fecha": "2026-09-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-336",
+    "nombre": "Seminario Biblioteca Central",
+    "fecha": "2026-03-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-337",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-12-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-338",
+    "nombre": "Congreso CUNOC",
+    "fecha": "2026-03-21",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-339",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-09-08",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-340",
+    "nombre": "Feria USAC",
+    "fecha": "2026-12-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-341",
+    "nombre": "Foro Centro Cultural",
+    "fecha": "2026-05-01",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-342",
+    "nombre": "Conferencia CUM",
+    "fecha": "2026-07-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-343",
+    "nombre": "Festival Facultad de Arquitectura",
+    "fecha": "2026-02-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-344",
+    "nombre": "Seminario Facultad de Ingeniería",
+    "fecha": "2026-08-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-345",
+    "nombre": "Seminario CUM",
+    "fecha": "2026-11-24",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-346",
+    "nombre": "Concierto USAC",
+    "fecha": "2026-06-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-347",
+    "nombre": "Taller CUNOC",
+    "fecha": "2026-04-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-348",
+    "nombre": "Cineforo Biblioteca Central",
+    "fecha": "2026-04-17",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-349",
+    "nombre": "Hackathon Facultad de Derecho",
+    "fecha": "2026-06-18",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-350",
+    "nombre": "Cineforo CUNOC",
+    "fecha": "2026-01-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-351",
+    "nombre": "Taller Facultad de Medicina",
+    "fecha": "2026-10-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-352",
+    "nombre": "Taller Facultad de Ingeniería",
+    "fecha": "2026-12-05",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-353",
+    "nombre": "Taller USAC",
+    "fecha": "2026-07-03",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-354",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-06-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-355",
+    "nombre": "Feria USAC",
+    "fecha": "2026-03-06",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-356",
+    "nombre": "Charla Facultad de Ingeniería",
+    "fecha": "2026-02-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-357",
+    "nombre": "Cineforo Facultad de Arquitectura",
+    "fecha": "2026-09-20",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-358",
+    "nombre": "Foro Biblioteca Central",
+    "fecha": "2026-04-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-359",
+    "nombre": "Concierto Auditorio Magno",
+    "fecha": "2026-12-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-360",
+    "nombre": "Foro CUM",
+    "fecha": "2026-01-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-361",
+    "nombre": "Foro Campus Central",
+    "fecha": "2026-08-07",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-362",
+    "nombre": "Foro Auditorio Magno",
+    "fecha": "2026-08-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-363",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-11-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-364",
+    "nombre": "Taller Facultad de Humanidades",
+    "fecha": "2026-11-16",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-365",
+    "nombre": "Charla Auditorio Magno",
+    "fecha": "2026-06-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-366",
+    "nombre": "Exposición Biblioteca Central",
+    "fecha": "2026-05-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-367",
+    "nombre": "Exposición Campus Central",
+    "fecha": "2026-02-20",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-368",
+    "nombre": "Conferencia CUM",
+    "fecha": "2026-11-30",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-369",
+    "nombre": "Charla Auditorio Magno",
+    "fecha": "2026-04-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-370",
+    "nombre": "Jornada Facultad de Derecho",
+    "fecha": "2026-07-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-371",
+    "nombre": "Foro Campus Central",
+    "fecha": "2026-08-01",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-372",
+    "nombre": "Torneo Campus Central",
+    "fecha": "2026-06-10",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-373",
+    "nombre": "Torneo Facultad de Medicina",
+    "fecha": "2026-12-18",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-374",
+    "nombre": "Conferencia Facultad de Ingeniería",
+    "fecha": "2026-02-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-375",
+    "nombre": "Conferencia Auditorio Magno",
+    "fecha": "2026-07-10",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-376",
+    "nombre": "Charla USAC",
+    "fecha": "2026-10-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-377",
+    "nombre": "Charla Facultad de Arquitectura",
+    "fecha": "2026-12-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-378",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-08-05",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-379",
+    "nombre": "Simposio USAC",
+    "fecha": "2026-05-28",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-380",
+    "nombre": "Torneo Facultad de Ingeniería",
+    "fecha": "2026-10-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-381",
+    "nombre": "Taller CUM",
+    "fecha": "2026-09-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-382",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-10-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-383",
+    "nombre": "Cineforo Facultad de Humanidades",
+    "fecha": "2026-10-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-384",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-11-15",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-385",
+    "nombre": "Festival Biblioteca Central",
+    "fecha": "2026-01-14",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-386",
+    "nombre": "Festival Auditorio Magno",
+    "fecha": "2026-05-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-387",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-06-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-388",
+    "nombre": "Torneo USAC",
+    "fecha": "2026-04-03",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-389",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-07-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-390",
+    "nombre": "Simposio CUM",
+    "fecha": "2026-01-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-391",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-07-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-392",
+    "nombre": "Torneo Facultad de Medicina",
+    "fecha": "2026-07-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-393",
+    "nombre": "Torneo CUNOC",
+    "fecha": "2026-11-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-394",
+    "nombre": "Concierto Facultad de Medicina",
+    "fecha": "2026-03-22",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-395",
+    "nombre": "Concierto CUM",
+    "fecha": "2026-02-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-396",
+    "nombre": "Festival Campus Central",
+    "fecha": "2026-09-06",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-397",
+    "nombre": "Congreso Facultad de Humanidades",
+    "fecha": "2026-04-21",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-398",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-08-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-399",
+    "nombre": "Festival CUM",
+    "fecha": "2026-10-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-400",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-01-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-401",
+    "nombre": "Exposición USAC",
+    "fecha": "2026-01-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-402",
+    "nombre": "Seminario Facultad de Medicina",
+    "fecha": "2026-05-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-403",
+    "nombre": "Conferencia USAC",
+    "fecha": "2026-09-12",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-404",
+    "nombre": "Taller Facultad de Medicina",
+    "fecha": "2026-07-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-405",
+    "nombre": "Seminario Biblioteca Central",
+    "fecha": "2026-10-14",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-406",
+    "nombre": "Cineforo Facultad de Arquitectura",
+    "fecha": "2026-02-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-407",
+    "nombre": "Simposio USAC",
+    "fecha": "2026-08-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-408",
+    "nombre": "Jornada Facultad de Ingeniería",
+    "fecha": "2026-06-10",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-409",
+    "nombre": "Exposición Campus Central",
+    "fecha": "2026-12-30",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-410",
+    "nombre": "Feria Facultad de Ingeniería",
+    "fecha": "2026-07-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-411",
+    "nombre": "Torneo Facultad de Medicina",
+    "fecha": "2026-11-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-412",
+    "nombre": "Simposio Facultad de Arquitectura",
+    "fecha": "2026-02-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-413",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-08-12",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-414",
+    "nombre": "Charla Facultad de Ingeniería",
+    "fecha": "2026-07-22",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-415",
+    "nombre": "Simposio Facultad de Arquitectura",
+    "fecha": "2026-04-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-416",
+    "nombre": "Taller Facultad de Ingeniería",
+    "fecha": "2026-09-19",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-417",
+    "nombre": "Charla Biblioteca Central",
+    "fecha": "2026-04-10",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-418",
+    "nombre": "Torneo Facultad de Arquitectura",
+    "fecha": "2026-11-27",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-419",
+    "nombre": "Seminario Facultad de Ingeniería",
+    "fecha": "2026-03-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-420",
+    "nombre": "Taller CUNOC",
+    "fecha": "2026-03-20",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-421",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-04-01",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-422",
+    "nombre": "Festival Centro Cultural",
+    "fecha": "2026-08-26",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-423",
+    "nombre": "Cineforo CUNOC",
+    "fecha": "2026-08-18",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-424",
+    "nombre": "Jornada CUNOC",
+    "fecha": "2026-11-26",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-425",
+    "nombre": "Exposición Facultad de Arquitectura",
+    "fecha": "2026-11-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-426",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-08-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-427",
+    "nombre": "Feria Facultad de Humanidades",
+    "fecha": "2026-10-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-428",
+    "nombre": "Charla Facultad de Ingeniería",
+    "fecha": "2026-06-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-429",
+    "nombre": "Concierto USAC",
+    "fecha": "2026-07-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-430",
+    "nombre": "Conferencia CUM",
+    "fecha": "2026-02-16",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-431",
+    "nombre": "Charla Campus Central",
+    "fecha": "2026-08-25",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-432",
+    "nombre": "Cineforo Auditorio Magno",
+    "fecha": "2026-01-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-433",
+    "nombre": "Cineforo CUNOC",
+    "fecha": "2026-11-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-434",
+    "nombre": "Exposición Centro Cultural",
+    "fecha": "2026-09-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-435",
+    "nombre": "Concierto Centro Cultural",
+    "fecha": "2026-02-22",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-436",
+    "nombre": "Hackathon Facultad de Arquitectura",
+    "fecha": "2026-02-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-437",
+    "nombre": "Taller USAC",
+    "fecha": "2026-05-07",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-438",
+    "nombre": "Foro Biblioteca Central",
+    "fecha": "2026-09-25",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-439",
+    "nombre": "Torneo Facultad de Arquitectura",
+    "fecha": "2026-05-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-440",
+    "nombre": "Cineforo Facultad de Arquitectura",
+    "fecha": "2026-12-14",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-441",
+    "nombre": "Cineforo CUM",
+    "fecha": "2026-11-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-442",
+    "nombre": "Torneo Facultad de Ingeniería",
+    "fecha": "2026-10-13",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-443",
+    "nombre": "Feria Facultad de Humanidades",
+    "fecha": "2026-12-03",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-444",
+    "nombre": "Exposición Facultad de Medicina",
+    "fecha": "2026-06-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-445",
+    "nombre": "Festival Facultad de Medicina",
+    "fecha": "2026-06-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-446",
+    "nombre": "Festival Auditorio Magno",
+    "fecha": "2026-12-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-447",
+    "nombre": "Exposición Auditorio Magno",
+    "fecha": "2026-02-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-448",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-06-18",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-449",
+    "nombre": "Festival Auditorio Magno",
+    "fecha": "2026-12-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-450",
+    "nombre": "Conferencia CUM",
+    "fecha": "2026-12-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-451",
+    "nombre": "Torneo USAC",
+    "fecha": "2026-07-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-452",
+    "nombre": "Seminario Facultad de Arquitectura",
+    "fecha": "2026-09-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-453",
+    "nombre": "Taller Facultad de Medicina",
+    "fecha": "2026-02-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-454",
+    "nombre": "Cineforo Facultad de Ingeniería",
+    "fecha": "2026-09-17",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-455",
+    "nombre": "Hackathon Auditorio Magno",
+    "fecha": "2026-09-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-456",
+    "nombre": "Torneo CUNOC",
+    "fecha": "2026-03-09",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-457",
+    "nombre": "Taller Facultad de Medicina",
+    "fecha": "2026-04-03",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-458",
+    "nombre": "Cineforo CUNOC",
+    "fecha": "2026-03-26",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-459",
+    "nombre": "Concierto Campus Central",
+    "fecha": "2026-07-06",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-460",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-11-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-461",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-04-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-462",
+    "nombre": "Feria Centro Cultural",
+    "fecha": "2026-04-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-463",
+    "nombre": "Exposición Centro Cultural",
+    "fecha": "2026-08-25",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-464",
+    "nombre": "Cineforo Campus Central",
+    "fecha": "2026-09-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-465",
+    "nombre": "Taller Facultad de Derecho",
+    "fecha": "2026-11-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-466",
+    "nombre": "Feria USAC",
+    "fecha": "2026-11-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-467",
+    "nombre": "Torneo Biblioteca Central",
+    "fecha": "2026-02-22",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-468",
+    "nombre": "Charla Facultad de Ingeniería",
+    "fecha": "2026-05-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-469",
+    "nombre": "Taller Facultad de Humanidades",
+    "fecha": "2026-08-19",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-470",
+    "nombre": "Taller Campus Central",
+    "fecha": "2026-02-16",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-471",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-06-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-472",
+    "nombre": "Congreso USAC",
+    "fecha": "2026-07-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-473",
+    "nombre": "Seminario Campus Central",
+    "fecha": "2026-02-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-474",
+    "nombre": "Concierto Facultad de Arquitectura",
+    "fecha": "2026-02-20",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-475",
+    "nombre": "Festival Facultad de Arquitectura",
+    "fecha": "2026-03-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-476",
+    "nombre": "Feria Centro Cultural",
+    "fecha": "2026-12-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-477",
+    "nombre": "Cineforo Auditorio Magno",
+    "fecha": "2026-08-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-478",
+    "nombre": "Concierto Facultad de Ingeniería",
+    "fecha": "2026-01-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-479",
+    "nombre": "Hackathon Facultad de Medicina",
+    "fecha": "2026-10-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-480",
+    "nombre": "Exposición Biblioteca Central",
+    "fecha": "2026-08-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-481",
+    "nombre": "Feria Facultad de Derecho",
+    "fecha": "2026-06-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-482",
+    "nombre": "Seminario Campus Central",
+    "fecha": "2026-11-24",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-483",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-02-26",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-484",
+    "nombre": "Foro CUNOC",
+    "fecha": "2026-10-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-485",
+    "nombre": "Charla CUNOC",
+    "fecha": "2026-05-04",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-486",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-01-01",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-487",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-08-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-488",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-09-26",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-489",
+    "nombre": "Conferencia Biblioteca Central",
+    "fecha": "2026-10-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-490",
+    "nombre": "Charla Biblioteca Central",
+    "fecha": "2026-01-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-491",
+    "nombre": "Foro USAC",
+    "fecha": "2026-11-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-492",
+    "nombre": "Torneo Facultad de Humanidades",
+    "fecha": "2026-01-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-493",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-05-04",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-494",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-10-25",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-495",
+    "nombre": "Torneo Facultad de Medicina",
+    "fecha": "2026-01-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-496",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-03-31",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-497",
+    "nombre": "Festival Centro Cultural",
+    "fecha": "2026-12-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-498",
+    "nombre": "Taller Facultad de Medicina",
+    "fecha": "2026-02-02",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-499",
+    "nombre": "Foro USAC",
+    "fecha": "2026-05-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-500",
+    "nombre": "Cineforo Facultad de Derecho",
+    "fecha": "2026-01-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-501",
+    "nombre": "Feria Biblioteca Central",
+    "fecha": "2026-07-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-502",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-05-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-503",
+    "nombre": "Festival Facultad de Derecho",
+    "fecha": "2026-05-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-504",
+    "nombre": "Cineforo USAC",
+    "fecha": "2026-12-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-505",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-08-12",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-506",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-07-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-507",
+    "nombre": "Taller Centro Cultural",
+    "fecha": "2026-12-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-508",
+    "nombre": "Jornada Biblioteca Central",
+    "fecha": "2026-05-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-509",
+    "nombre": "Simposio Campus Central",
+    "fecha": "2026-02-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-510",
+    "nombre": "Hackathon Facultad de Medicina",
+    "fecha": "2026-10-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-511",
+    "nombre": "Conferencia Facultad de Ingeniería",
+    "fecha": "2026-06-17",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-512",
+    "nombre": "Feria Centro Cultural",
+    "fecha": "2026-11-05",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-513",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-08-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-514",
+    "nombre": "Concierto Auditorio Magno",
+    "fecha": "2026-06-30",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-515",
+    "nombre": "Congreso Facultad de Humanidades",
+    "fecha": "2026-11-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-516",
+    "nombre": "Concierto Facultad de Ingeniería",
+    "fecha": "2026-12-10",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-517",
+    "nombre": "Torneo Biblioteca Central",
+    "fecha": "2026-12-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-518",
+    "nombre": "Concierto Facultad de Medicina",
+    "fecha": "2026-11-08",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-519",
+    "nombre": "Foro USAC",
+    "fecha": "2026-03-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-520",
+    "nombre": "Cineforo CUM",
+    "fecha": "2026-07-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-521",
+    "nombre": "Exposición USAC",
+    "fecha": "2026-11-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-522",
+    "nombre": "Foro Facultad de Arquitectura",
+    "fecha": "2026-07-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-523",
+    "nombre": "Conferencia CUNOC",
+    "fecha": "2026-03-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-524",
+    "nombre": "Congreso Facultad de Arquitectura",
+    "fecha": "2026-11-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-525",
+    "nombre": "Conferencia USAC",
+    "fecha": "2026-04-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-526",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-03-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-527",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-08-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-528",
+    "nombre": "Exposición Facultad de Humanidades",
+    "fecha": "2026-12-22",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-529",
+    "nombre": "Foro Facultad de Derecho",
+    "fecha": "2026-03-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-530",
+    "nombre": "Conferencia Centro Cultural",
+    "fecha": "2026-03-30",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-531",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-12-16",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-532",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-06-27",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-533",
+    "nombre": "Charla Biblioteca Central",
+    "fecha": "2026-05-29",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-534",
+    "nombre": "Hackathon Facultad de Medicina",
+    "fecha": "2026-12-31",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-535",
+    "nombre": "Simposio CUM",
+    "fecha": "2026-03-31",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-536",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-03-04",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-537",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-05-02",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-538",
+    "nombre": "Concierto Facultad de Arquitectura",
+    "fecha": "2026-10-11",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-539",
+    "nombre": "Foro Biblioteca Central",
+    "fecha": "2026-03-08",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-540",
+    "nombre": "Conferencia Facultad de Ingeniería",
+    "fecha": "2026-06-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-541",
+    "nombre": "Simposio Auditorio Magno",
+    "fecha": "2026-09-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-542",
+    "nombre": "Cineforo Campus Central",
+    "fecha": "2026-10-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-543",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-02-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-544",
+    "nombre": "Festival Biblioteca Central",
+    "fecha": "2026-06-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-545",
+    "nombre": "Hackathon Biblioteca Central",
+    "fecha": "2026-11-24",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-546",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-08-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-547",
+    "nombre": "Hackathon USAC",
+    "fecha": "2026-03-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-548",
+    "nombre": "Feria Facultad de Medicina",
+    "fecha": "2026-03-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-549",
+    "nombre": "Simposio Facultad de Derecho",
+    "fecha": "2026-06-27",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-550",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-02-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-551",
+    "nombre": "Festival Biblioteca Central",
+    "fecha": "2026-05-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-552",
+    "nombre": "Feria CUNOC",
+    "fecha": "2026-10-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-553",
+    "nombre": "Festival Facultad de Medicina",
+    "fecha": "2026-10-31",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-554",
+    "nombre": "Taller Facultad de Medicina",
+    "fecha": "2026-12-04",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-555",
+    "nombre": "Jornada CUNOC",
+    "fecha": "2026-06-22",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-556",
+    "nombre": "Exposición USAC",
+    "fecha": "2026-01-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-557",
+    "nombre": "Festival CUNOC",
+    "fecha": "2026-05-16",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-558",
+    "nombre": "Cineforo CUNOC",
+    "fecha": "2026-08-02",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-559",
+    "nombre": "Concierto Centro Cultural",
+    "fecha": "2026-11-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-560",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-09-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-561",
+    "nombre": "Cineforo CUM",
+    "fecha": "2026-07-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-562",
+    "nombre": "Conferencia Auditorio Magno",
+    "fecha": "2026-01-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-563",
+    "nombre": "Congreso Centro Cultural",
+    "fecha": "2026-08-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-564",
+    "nombre": "Exposición Facultad de Medicina",
+    "fecha": "2026-06-10",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-565",
+    "nombre": "Torneo Auditorio Magno",
+    "fecha": "2026-06-26",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-566",
+    "nombre": "Taller Facultad de Arquitectura",
+    "fecha": "2026-09-21",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-567",
+    "nombre": "Torneo Facultad de Derecho",
+    "fecha": "2026-08-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-568",
+    "nombre": "Foro Facultad de Derecho",
+    "fecha": "2026-03-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-569",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-11-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-570",
+    "nombre": "Hackathon Facultad de Medicina",
+    "fecha": "2026-06-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-571",
+    "nombre": "Simposio Facultad de Arquitectura",
+    "fecha": "2026-04-08",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-572",
+    "nombre": "Foro Biblioteca Central",
+    "fecha": "2026-08-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-573",
+    "nombre": "Feria Centro Cultural",
+    "fecha": "2026-01-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-574",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-08-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-575",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-06-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-576",
+    "nombre": "Feria Centro Cultural",
+    "fecha": "2026-11-02",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-577",
+    "nombre": "Festival CUM",
+    "fecha": "2026-08-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-578",
+    "nombre": "Concierto Facultad de Ingeniería",
+    "fecha": "2026-08-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-579",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-07-07",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-580",
+    "nombre": "Torneo USAC",
+    "fecha": "2026-07-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-581",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-07-05",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-582",
+    "nombre": "Conferencia Campus Central",
+    "fecha": "2026-09-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-583",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-11-16",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-584",
+    "nombre": "Conferencia Facultad de Medicina",
+    "fecha": "2026-02-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-585",
+    "nombre": "Cineforo Facultad de Arquitectura",
+    "fecha": "2026-10-13",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-586",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-04-12",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-587",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-01-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-588",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-06-20",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-589",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-03-18",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-590",
+    "nombre": "Charla Facultad de Medicina",
+    "fecha": "2026-06-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-591",
+    "nombre": "Torneo Facultad de Medicina",
+    "fecha": "2026-07-21",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-592",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-10-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-593",
+    "nombre": "Hackathon Biblioteca Central",
+    "fecha": "2026-09-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-594",
+    "nombre": "Exposición Facultad de Humanidades",
+    "fecha": "2026-09-01",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-595",
+    "nombre": "Torneo Facultad de Arquitectura",
+    "fecha": "2026-12-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-596",
+    "nombre": "Congreso CUNOC",
+    "fecha": "2026-06-07",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-597",
+    "nombre": "Simposio Auditorio Magno",
+    "fecha": "2026-11-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-598",
+    "nombre": "Foro Facultad de Humanidades",
+    "fecha": "2026-12-02",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-599",
+    "nombre": "Cineforo CUNOC",
+    "fecha": "2026-10-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-600",
+    "nombre": "Concierto CUNOC",
+    "fecha": "2026-09-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-601",
+    "nombre": "Festival Auditorio Magno",
+    "fecha": "2026-11-14",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-602",
+    "nombre": "Congreso Facultad de Medicina",
+    "fecha": "2026-12-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-603",
+    "nombre": "Exposición Auditorio Magno",
+    "fecha": "2026-02-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-604",
+    "nombre": "Foro Facultad de Arquitectura",
+    "fecha": "2026-08-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-605",
+    "nombre": "Simposio Facultad de Derecho",
+    "fecha": "2026-07-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-606",
+    "nombre": "Exposición Centro Cultural",
+    "fecha": "2026-02-01",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-607",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-10-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-608",
+    "nombre": "Festival Centro Cultural",
+    "fecha": "2026-09-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-609",
+    "nombre": "Taller Centro Cultural",
+    "fecha": "2026-09-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-610",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-12-15",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-611",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-11-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-612",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-10-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-613",
+    "nombre": "Feria Facultad de Humanidades",
+    "fecha": "2026-12-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-614",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-06-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-615",
+    "nombre": "Charla Auditorio Magno",
+    "fecha": "2026-05-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-616",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-10-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-617",
+    "nombre": "Congreso Facultad de Arquitectura",
+    "fecha": "2026-03-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-618",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-02-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-619",
+    "nombre": "Foro CUM",
+    "fecha": "2026-05-12",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-620",
+    "nombre": "Seminario Facultad de Derecho",
+    "fecha": "2026-10-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-621",
+    "nombre": "Charla Auditorio Magno",
+    "fecha": "2026-05-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-622",
+    "nombre": "Exposición Auditorio Magno",
+    "fecha": "2026-10-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-623",
+    "nombre": "Concierto CUM",
+    "fecha": "2026-09-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-624",
+    "nombre": "Seminario USAC",
+    "fecha": "2026-02-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-625",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-02-21",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-626",
+    "nombre": "Taller USAC",
+    "fecha": "2026-10-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-627",
+    "nombre": "Taller Campus Central",
+    "fecha": "2026-12-01",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-628",
+    "nombre": "Jornada Centro Cultural",
+    "fecha": "2026-09-02",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-629",
+    "nombre": "Cineforo Facultad de Humanidades",
+    "fecha": "2026-06-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-630",
+    "nombre": "Concierto Facultad de Ingeniería",
+    "fecha": "2026-11-30",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-631",
+    "nombre": "Charla Auditorio Magno",
+    "fecha": "2026-01-20",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-632",
+    "nombre": "Taller Campus Central",
+    "fecha": "2026-04-01",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-633",
+    "nombre": "Concierto Campus Central",
+    "fecha": "2026-09-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-634",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-01-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-635",
+    "nombre": "Exposición CUNOC",
+    "fecha": "2026-02-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-636",
+    "nombre": "Torneo Facultad de Humanidades",
+    "fecha": "2026-08-21",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-637",
+    "nombre": "Charla Biblioteca Central",
+    "fecha": "2026-09-10",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-638",
+    "nombre": "Taller Biblioteca Central",
+    "fecha": "2026-08-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-639",
+    "nombre": "Cineforo Facultad de Ingeniería",
+    "fecha": "2026-06-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-640",
+    "nombre": "Foro CUM",
+    "fecha": "2026-05-12",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-641",
+    "nombre": "Concierto Auditorio Magno",
+    "fecha": "2026-06-22",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-642",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-04-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-643",
+    "nombre": "Hackathon CUM",
+    "fecha": "2026-07-27",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-644",
+    "nombre": "Charla Facultad de Arquitectura",
+    "fecha": "2026-02-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-645",
+    "nombre": "Conferencia Facultad de Medicina",
+    "fecha": "2026-03-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-646",
+    "nombre": "Jornada Facultad de Derecho",
+    "fecha": "2026-01-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-647",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-05-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-648",
+    "nombre": "Feria CUNOC",
+    "fecha": "2026-10-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-649",
+    "nombre": "Festival Facultad de Arquitectura",
+    "fecha": "2026-12-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-650",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-08-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-651",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-09-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-652",
+    "nombre": "Jornada Auditorio Magno",
+    "fecha": "2026-06-09",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-653",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-07-08",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-654",
+    "nombre": "Seminario Facultad de Medicina",
+    "fecha": "2026-09-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-655",
+    "nombre": "Simposio CUNOC",
+    "fecha": "2026-07-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-656",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-10-03",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-657",
+    "nombre": "Hackathon Facultad de Derecho",
+    "fecha": "2026-05-07",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-658",
+    "nombre": "Exposición Facultad de Ingeniería",
+    "fecha": "2026-09-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-659",
+    "nombre": "Simposio Facultad de Arquitectura",
+    "fecha": "2026-02-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-660",
+    "nombre": "Conferencia USAC",
+    "fecha": "2026-10-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-661",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-10-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-662",
+    "nombre": "Torneo Biblioteca Central",
+    "fecha": "2026-08-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-663",
+    "nombre": "Seminario Auditorio Magno",
+    "fecha": "2026-10-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-664",
+    "nombre": "Jornada Biblioteca Central",
+    "fecha": "2026-08-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-665",
+    "nombre": "Foro Facultad de Medicina",
+    "fecha": "2026-09-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-666",
+    "nombre": "Exposición USAC",
+    "fecha": "2026-10-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-667",
+    "nombre": "Cineforo Facultad de Humanidades",
+    "fecha": "2026-01-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-668",
+    "nombre": "Hackathon USAC",
+    "fecha": "2026-04-22",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-669",
+    "nombre": "Concierto Campus Central",
+    "fecha": "2026-06-26",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-670",
+    "nombre": "Charla USAC",
+    "fecha": "2026-02-05",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-671",
+    "nombre": "Foro USAC",
+    "fecha": "2026-05-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-672",
+    "nombre": "Cineforo Facultad de Medicina",
+    "fecha": "2026-11-25",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-673",
+    "nombre": "Festival Campus Central",
+    "fecha": "2026-07-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-674",
+    "nombre": "Congreso Centro Cultural",
+    "fecha": "2026-07-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-675",
+    "nombre": "Festival CUM",
+    "fecha": "2026-10-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-676",
+    "nombre": "Hackathon Facultad de Arquitectura",
+    "fecha": "2026-03-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-677",
+    "nombre": "Charla Campus Central",
+    "fecha": "2026-09-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-678",
+    "nombre": "Seminario USAC",
+    "fecha": "2026-01-12",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-679",
+    "nombre": "Foro CUM",
+    "fecha": "2026-10-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-680",
+    "nombre": "Congreso Facultad de Derecho",
+    "fecha": "2026-05-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-681",
+    "nombre": "Taller Facultad de Humanidades",
+    "fecha": "2026-04-07",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-682",
+    "nombre": "Simposio Facultad de Ingeniería",
+    "fecha": "2026-01-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-683",
+    "nombre": "Congreso CUNOC",
+    "fecha": "2026-01-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-684",
+    "nombre": "Conferencia Facultad de Ingeniería",
+    "fecha": "2026-11-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-685",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-12-27",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-686",
+    "nombre": "Seminario Auditorio Magno",
+    "fecha": "2026-01-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-687",
+    "nombre": "Seminario Biblioteca Central",
+    "fecha": "2026-04-22",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-688",
+    "nombre": "Cineforo USAC",
+    "fecha": "2026-03-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-689",
+    "nombre": "Feria Facultad de Derecho",
+    "fecha": "2026-10-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-690",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-06-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-691",
+    "nombre": "Jornada Facultad de Medicina",
+    "fecha": "2026-12-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-692",
+    "nombre": "Congreso Facultad de Humanidades",
+    "fecha": "2026-05-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-693",
+    "nombre": "Exposición Auditorio Magno",
+    "fecha": "2026-03-31",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-694",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-09-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-695",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-12-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-696",
+    "nombre": "Charla Facultad de Arquitectura",
+    "fecha": "2026-12-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-697",
+    "nombre": "Taller Facultad de Humanidades",
+    "fecha": "2026-07-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-698",
+    "nombre": "Charla Centro Cultural",
+    "fecha": "2026-05-04",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-699",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-03-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-700",
+    "nombre": "Jornada USAC",
+    "fecha": "2026-10-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-701",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-09-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-702",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-04-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-703",
+    "nombre": "Conferencia Centro Cultural",
+    "fecha": "2026-07-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-704",
+    "nombre": "Simposio Facultad de Derecho",
+    "fecha": "2026-01-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-705",
+    "nombre": "Festival CUNOC",
+    "fecha": "2026-11-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-706",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-10-28",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-707",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-09-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-708",
+    "nombre": "Jornada Facultad de Arquitectura",
+    "fecha": "2026-06-05",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-709",
+    "nombre": "Concierto Facultad de Derecho",
+    "fecha": "2026-04-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-710",
+    "nombre": "Conferencia Auditorio Magno",
+    "fecha": "2026-09-03",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-711",
+    "nombre": "Simposio CUNOC",
+    "fecha": "2026-12-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-712",
+    "nombre": "Jornada Facultad de Derecho",
+    "fecha": "2026-10-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-713",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-08-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-714",
+    "nombre": "Torneo Facultad de Humanidades",
+    "fecha": "2026-05-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-715",
+    "nombre": "Jornada Centro Cultural",
+    "fecha": "2026-08-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-716",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-06-13",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-717",
+    "nombre": "Torneo Facultad de Arquitectura",
+    "fecha": "2026-07-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-718",
+    "nombre": "Hackathon Facultad de Derecho",
+    "fecha": "2026-03-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-719",
+    "nombre": "Charla CUNOC",
+    "fecha": "2026-10-24",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-720",
+    "nombre": "Feria Facultad de Medicina",
+    "fecha": "2026-04-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-721",
+    "nombre": "Congreso CUNOC",
+    "fecha": "2026-05-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-722",
+    "nombre": "Festival CUM",
+    "fecha": "2026-06-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-723",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-11-25",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-724",
+    "nombre": "Foro Facultad de Medicina",
+    "fecha": "2026-06-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-725",
+    "nombre": "Simposio Biblioteca Central",
+    "fecha": "2026-09-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-726",
+    "nombre": "Jornada Biblioteca Central",
+    "fecha": "2026-11-25",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-727",
+    "nombre": "Charla USAC",
+    "fecha": "2026-02-08",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-728",
+    "nombre": "Festival USAC",
+    "fecha": "2026-01-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-729",
+    "nombre": "Hackathon CUM",
+    "fecha": "2026-04-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-730",
+    "nombre": "Taller USAC",
+    "fecha": "2026-04-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-731",
+    "nombre": "Torneo USAC",
+    "fecha": "2026-11-13",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-732",
+    "nombre": "Jornada CUNOC",
+    "fecha": "2026-09-05",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-733",
+    "nombre": "Concierto USAC",
+    "fecha": "2026-09-30",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-734",
+    "nombre": "Concierto USAC",
+    "fecha": "2026-09-29",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-735",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-01-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-736",
+    "nombre": "Simposio CUM",
+    "fecha": "2026-08-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-737",
+    "nombre": "Jornada Facultad de Medicina",
+    "fecha": "2026-02-24",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-738",
+    "nombre": "Charla Facultad de Medicina",
+    "fecha": "2026-05-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-739",
+    "nombre": "Charla Facultad de Humanidades",
+    "fecha": "2026-07-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-740",
+    "nombre": "Congreso Facultad de Ingeniería",
+    "fecha": "2026-07-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-741",
+    "nombre": "Foro CUNOC",
+    "fecha": "2026-05-05",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-742",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-12-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-743",
+    "nombre": "Conferencia CUM",
+    "fecha": "2026-11-29",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-744",
+    "nombre": "Conferencia Campus Central",
+    "fecha": "2026-07-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-745",
+    "nombre": "Foro USAC",
+    "fecha": "2026-11-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-746",
+    "nombre": "Taller Facultad de Ingeniería",
+    "fecha": "2026-09-13",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-747",
+    "nombre": "Festival Facultad de Arquitectura",
+    "fecha": "2026-10-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-748",
+    "nombre": "Conferencia Biblioteca Central",
+    "fecha": "2026-01-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-749",
+    "nombre": "Jornada Auditorio Magno",
+    "fecha": "2026-10-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-750",
+    "nombre": "Concierto Facultad de Ingeniería",
+    "fecha": "2026-12-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-751",
+    "nombre": "Jornada Biblioteca Central",
+    "fecha": "2026-10-16",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-752",
+    "nombre": "Taller Facultad de Arquitectura",
+    "fecha": "2026-01-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-753",
+    "nombre": "Exposición Facultad de Medicina",
+    "fecha": "2026-12-31",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-754",
+    "nombre": "Jornada Facultad de Ingeniería",
+    "fecha": "2026-06-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-755",
+    "nombre": "Seminario CUNOC",
+    "fecha": "2026-07-19",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-756",
+    "nombre": "Charla Facultad de Arquitectura",
+    "fecha": "2026-07-16",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-757",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-02-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-758",
+    "nombre": "Torneo USAC",
+    "fecha": "2026-02-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-759",
+    "nombre": "Hackathon Facultad de Ingeniería",
+    "fecha": "2026-06-24",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-760",
+    "nombre": "Exposición CUNOC",
+    "fecha": "2026-07-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-761",
+    "nombre": "Torneo USAC",
+    "fecha": "2026-11-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-762",
+    "nombre": "Foro Centro Cultural",
+    "fecha": "2026-04-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-763",
+    "nombre": "Congreso Campus Central",
+    "fecha": "2026-04-06",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-764",
+    "nombre": "Festival Campus Central",
+    "fecha": "2026-02-13",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-765",
+    "nombre": "Feria Facultad de Derecho",
+    "fecha": "2026-02-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-766",
+    "nombre": "Taller Campus Central",
+    "fecha": "2026-12-31",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-767",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-07-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-768",
+    "nombre": "Conferencia Facultad de Ingeniería",
+    "fecha": "2026-01-03",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-769",
+    "nombre": "Foro Facultad de Arquitectura",
+    "fecha": "2026-05-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-770",
+    "nombre": "Conferencia Facultad de Medicina",
+    "fecha": "2026-08-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-771",
+    "nombre": "Charla Biblioteca Central",
+    "fecha": "2026-07-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-772",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-10-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-773",
+    "nombre": "Exposición Facultad de Arquitectura",
+    "fecha": "2026-07-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-774",
+    "nombre": "Congreso Campus Central",
+    "fecha": "2026-02-13",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-775",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-10-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-776",
+    "nombre": "Festival Campus Central",
+    "fecha": "2026-03-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-777",
+    "nombre": "Feria Facultad de Humanidades",
+    "fecha": "2026-09-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-778",
+    "nombre": "Taller Campus Central",
+    "fecha": "2026-05-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-779",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-07-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-780",
+    "nombre": "Seminario Auditorio Magno",
+    "fecha": "2026-11-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-781",
+    "nombre": "Exposición Facultad de Derecho",
+    "fecha": "2026-08-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-782",
+    "nombre": "Feria USAC",
+    "fecha": "2026-07-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-783",
+    "nombre": "Exposición Campus Central",
+    "fecha": "2026-06-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-784",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-11-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-785",
+    "nombre": "Torneo CUNOC",
+    "fecha": "2026-12-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-786",
+    "nombre": "Torneo Facultad de Medicina",
+    "fecha": "2026-07-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-787",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-12-22",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-788",
+    "nombre": "Exposición Facultad de Derecho",
+    "fecha": "2026-06-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-789",
+    "nombre": "Hackathon Campus Central",
+    "fecha": "2026-07-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-790",
+    "nombre": "Exposición Facultad de Derecho",
+    "fecha": "2026-10-31",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-791",
+    "nombre": "Taller CUM",
+    "fecha": "2026-10-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-792",
+    "nombre": "Simposio Centro Cultural",
+    "fecha": "2026-12-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-793",
+    "nombre": "Cineforo Facultad de Humanidades",
+    "fecha": "2026-12-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-794",
+    "nombre": "Hackathon Campus Central",
+    "fecha": "2026-12-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-795",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-05-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-796",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-08-05",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-797",
+    "nombre": "Conferencia Centro Cultural",
+    "fecha": "2026-11-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-798",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-09-17",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-799",
+    "nombre": "Hackathon Auditorio Magno",
+    "fecha": "2026-08-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-800",
+    "nombre": "Cineforo Facultad de Arquitectura",
+    "fecha": "2026-12-26",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-801",
+    "nombre": "Charla CUNOC",
+    "fecha": "2026-11-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-802",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-12-03",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-803",
+    "nombre": "Taller CUM",
+    "fecha": "2026-11-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-804",
+    "nombre": "Festival CUM",
+    "fecha": "2026-11-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-805",
+    "nombre": "Cineforo Facultad de Arquitectura",
+    "fecha": "2026-08-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-806",
+    "nombre": "Conferencia Facultad de Humanidades",
+    "fecha": "2026-04-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-807",
+    "nombre": "Charla Biblioteca Central",
+    "fecha": "2026-10-25",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-808",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-07-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-809",
+    "nombre": "Cineforo CUM",
+    "fecha": "2026-10-29",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-810",
+    "nombre": "Taller Facultad de Arquitectura",
+    "fecha": "2026-01-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-811",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-02-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-812",
+    "nombre": "Simposio Facultad de Medicina",
+    "fecha": "2026-06-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-813",
+    "nombre": "Foro Facultad de Derecho",
+    "fecha": "2026-09-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-814",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-08-13",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-815",
+    "nombre": "Foro Facultad de Arquitectura",
+    "fecha": "2026-02-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-816",
+    "nombre": "Cineforo Auditorio Magno",
+    "fecha": "2026-02-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-817",
+    "nombre": "Torneo CUM",
+    "fecha": "2026-02-25",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-818",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-05-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-819",
+    "nombre": "Charla Facultad de Medicina",
+    "fecha": "2026-06-19",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-820",
+    "nombre": "Foro Facultad de Derecho",
+    "fecha": "2026-07-27",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-821",
+    "nombre": "Taller CUM",
+    "fecha": "2026-12-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-822",
+    "nombre": "Concierto Auditorio Magno",
+    "fecha": "2026-11-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-823",
+    "nombre": "Foro CUNOC",
+    "fecha": "2026-08-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-824",
+    "nombre": "Simposio Facultad de Derecho",
+    "fecha": "2026-04-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-825",
+    "nombre": "Simposio Facultad de Ingeniería",
+    "fecha": "2026-10-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-826",
+    "nombre": "Hackathon Biblioteca Central",
+    "fecha": "2026-04-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-827",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-02-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-828",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-09-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-829",
+    "nombre": "Torneo CUNOC",
+    "fecha": "2026-07-18",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-830",
+    "nombre": "Exposición Facultad de Ingeniería",
+    "fecha": "2026-06-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-831",
+    "nombre": "Foro CUNOC",
+    "fecha": "2026-03-30",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-832",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-11-11",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-833",
+    "nombre": "Festival Facultad de Medicina",
+    "fecha": "2026-06-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-834",
+    "nombre": "Feria Facultad de Ingeniería",
+    "fecha": "2026-04-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-835",
+    "nombre": "Taller Biblioteca Central",
+    "fecha": "2026-07-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-836",
+    "nombre": "Taller CUNOC",
+    "fecha": "2026-07-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-837",
+    "nombre": "Foro CUM",
+    "fecha": "2026-10-03",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-838",
+    "nombre": "Festival Facultad de Medicina",
+    "fecha": "2026-10-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-839",
+    "nombre": "Feria Facultad de Medicina",
+    "fecha": "2026-04-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-840",
+    "nombre": "Foro CUNOC",
+    "fecha": "2026-01-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-841",
+    "nombre": "Concierto Centro Cultural",
+    "fecha": "2026-03-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-842",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-09-16",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-843",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-09-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-844",
+    "nombre": "Hackathon Centro Cultural",
+    "fecha": "2026-09-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-845",
+    "nombre": "Exposición USAC",
+    "fecha": "2026-04-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-846",
+    "nombre": "Feria Facultad de Derecho",
+    "fecha": "2026-10-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-847",
+    "nombre": "Cineforo Centro Cultural",
+    "fecha": "2026-10-17",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-848",
+    "nombre": "Cineforo Centro Cultural",
+    "fecha": "2026-10-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-849",
+    "nombre": "Exposición Facultad de Ingeniería",
+    "fecha": "2026-05-18",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-850",
+    "nombre": "Hackathon Facultad de Arquitectura",
+    "fecha": "2026-10-05",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-851",
+    "nombre": "Concierto Auditorio Magno",
+    "fecha": "2026-08-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-852",
+    "nombre": "Congreso Facultad de Ingeniería",
+    "fecha": "2026-12-01",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-853",
+    "nombre": "Feria USAC",
+    "fecha": "2026-08-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-854",
+    "nombre": "Hackathon Facultad de Ingeniería",
+    "fecha": "2026-08-13",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-855",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-04-18",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-856",
+    "nombre": "Exposición Auditorio Magno",
+    "fecha": "2026-06-29",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-857",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-08-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-858",
+    "nombre": "Taller Facultad de Derecho",
+    "fecha": "2026-04-16",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-859",
+    "nombre": "Exposición Facultad de Arquitectura",
+    "fecha": "2026-09-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-860",
+    "nombre": "Charla Facultad de Medicina",
+    "fecha": "2026-06-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-861",
+    "nombre": "Feria Facultad de Humanidades",
+    "fecha": "2026-10-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-862",
+    "nombre": "Hackathon Biblioteca Central",
+    "fecha": "2026-12-14",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-863",
+    "nombre": "Taller Campus Central",
+    "fecha": "2026-01-31",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-864",
+    "nombre": "Hackathon CUM",
+    "fecha": "2026-03-06",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-865",
+    "nombre": "Taller Facultad de Derecho",
+    "fecha": "2026-03-16",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-866",
+    "nombre": "Hackathon Facultad de Derecho",
+    "fecha": "2026-12-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-867",
+    "nombre": "Taller CUNOC",
+    "fecha": "2026-11-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-868",
+    "nombre": "Congreso Campus Central",
+    "fecha": "2026-08-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-869",
+    "nombre": "Cineforo Facultad de Ingeniería",
+    "fecha": "2026-07-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-870",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-07-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-871",
+    "nombre": "Foro Facultad de Arquitectura",
+    "fecha": "2026-10-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-872",
+    "nombre": "Cineforo Auditorio Magno",
+    "fecha": "2026-02-17",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-873",
+    "nombre": "Foro CUM",
+    "fecha": "2026-12-07",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-874",
+    "nombre": "Hackathon Facultad de Ingeniería",
+    "fecha": "2026-10-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-875",
+    "nombre": "Congreso Facultad de Derecho",
+    "fecha": "2026-09-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-876",
+    "nombre": "Hackathon Facultad de Humanidades",
+    "fecha": "2026-06-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-877",
+    "nombre": "Taller CUNOC",
+    "fecha": "2026-09-06",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-878",
+    "nombre": "Jornada CUM",
+    "fecha": "2026-01-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-879",
+    "nombre": "Festival Centro Cultural",
+    "fecha": "2026-01-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-880",
+    "nombre": "Hackathon Facultad de Medicina",
+    "fecha": "2026-08-14",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-881",
+    "nombre": "Congreso Facultad de Derecho",
+    "fecha": "2026-12-19",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-882",
+    "nombre": "Jornada CUM",
+    "fecha": "2026-06-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-883",
+    "nombre": "Jornada Facultad de Humanidades",
+    "fecha": "2026-02-17",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-884",
+    "nombre": "Feria Facultad de Ingeniería",
+    "fecha": "2026-07-10",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-885",
+    "nombre": "Festival Facultad de Medicina",
+    "fecha": "2026-01-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-886",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-12-25",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-887",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-02-16",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-888",
+    "nombre": "Concierto Facultad de Derecho",
+    "fecha": "2026-09-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-889",
+    "nombre": "Exposición Facultad de Derecho",
+    "fecha": "2026-09-23",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-890",
+    "nombre": "Concierto USAC",
+    "fecha": "2026-12-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-891",
+    "nombre": "Conferencia Campus Central",
+    "fecha": "2026-12-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-892",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-07-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-893",
+    "nombre": "Cineforo Facultad de Ingeniería",
+    "fecha": "2026-02-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-894",
+    "nombre": "Jornada Facultad de Humanidades",
+    "fecha": "2026-03-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-895",
+    "nombre": "Hackathon Facultad de Medicina",
+    "fecha": "2026-11-25",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-896",
+    "nombre": "Taller Facultad de Ingeniería",
+    "fecha": "2026-09-29",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-897",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-03-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-898",
+    "nombre": "Simposio Facultad de Derecho",
+    "fecha": "2026-11-18",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-899",
+    "nombre": "Jornada Campus Central",
+    "fecha": "2026-11-12",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-900",
+    "nombre": "Hackathon Facultad de Derecho",
+    "fecha": "2026-02-14",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-901",
+    "nombre": "Taller Facultad de Ingeniería",
+    "fecha": "2026-10-29",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-902",
+    "nombre": "Torneo Campus Central",
+    "fecha": "2026-06-11",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-903",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-11-27",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-904",
+    "nombre": "Charla CUNOC",
+    "fecha": "2026-11-04",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-905",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-01-14",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-906",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-04-16",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-907",
+    "nombre": "Charla Facultad de Derecho",
+    "fecha": "2026-07-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-908",
+    "nombre": "Concierto Facultad de Derecho",
+    "fecha": "2026-09-11",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-909",
+    "nombre": "Seminario Centro Cultural",
+    "fecha": "2026-11-23",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-910",
+    "nombre": "Charla USAC",
+    "fecha": "2026-07-04",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-911",
+    "nombre": "Taller Campus Central",
+    "fecha": "2026-10-19",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-912",
+    "nombre": "Charla CUM",
+    "fecha": "2026-03-30",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-913",
+    "nombre": "Cineforo Facultad de Ingeniería",
+    "fecha": "2026-01-09",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-914",
+    "nombre": "Concierto Facultad de Humanidades",
+    "fecha": "2026-04-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-915",
+    "nombre": "Concierto Campus Central",
+    "fecha": "2026-09-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-916",
+    "nombre": "Simposio Biblioteca Central",
+    "fecha": "2026-08-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-917",
+    "nombre": "Congreso Facultad de Ingeniería",
+    "fecha": "2026-11-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-918",
+    "nombre": "Exposición Facultad de Medicina",
+    "fecha": "2026-05-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-919",
+    "nombre": "Conferencia Biblioteca Central",
+    "fecha": "2026-04-15",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-920",
+    "nombre": "Taller Biblioteca Central",
+    "fecha": "2026-06-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-921",
+    "nombre": "Festival CUM",
+    "fecha": "2026-12-15",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-922",
+    "nombre": "Feria Auditorio Magno",
+    "fecha": "2026-08-12",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-923",
+    "nombre": "Hackathon Facultad de Derecho",
+    "fecha": "2026-01-30",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-924",
+    "nombre": "Jornada Campus Central",
+    "fecha": "2026-03-01",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-925",
+    "nombre": "Exposición USAC",
+    "fecha": "2026-06-08",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-926",
+    "nombre": "Festival Auditorio Magno",
+    "fecha": "2026-03-31",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-927",
+    "nombre": "Simposio Facultad de Medicina",
+    "fecha": "2026-12-26",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-928",
+    "nombre": "Foro Facultad de Arquitectura",
+    "fecha": "2026-09-25",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-929",
+    "nombre": "Hackathon Auditorio Magno",
+    "fecha": "2026-05-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-930",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-05-18",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-931",
+    "nombre": "Conferencia USAC",
+    "fecha": "2026-06-21",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-932",
+    "nombre": "Feria Biblioteca Central",
+    "fecha": "2026-02-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-933",
+    "nombre": "Exposición CUM",
+    "fecha": "2026-02-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-934",
+    "nombre": "Charla Facultad de Arquitectura",
+    "fecha": "2026-01-29",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-935",
+    "nombre": "Exposición Facultad de Medicina",
+    "fecha": "2026-07-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-936",
+    "nombre": "Cineforo Facultad de Ingeniería",
+    "fecha": "2026-10-21",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-937",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-09-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-938",
+    "nombre": "Hackathon USAC",
+    "fecha": "2026-05-06",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-939",
+    "nombre": "Torneo Campus Central",
+    "fecha": "2026-03-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-940",
+    "nombre": "Hackathon USAC",
+    "fecha": "2026-10-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-941",
+    "nombre": "Simposio Auditorio Magno",
+    "fecha": "2026-12-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-942",
+    "nombre": "Torneo Facultad de Derecho",
+    "fecha": "2026-08-02",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-943",
+    "nombre": "Torneo Facultad de Humanidades",
+    "fecha": "2026-02-09",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-944",
+    "nombre": "Conferencia Biblioteca Central",
+    "fecha": "2026-12-11",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-945",
+    "nombre": "Taller Facultad de Derecho",
+    "fecha": "2026-09-22",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-946",
+    "nombre": "Congreso Facultad de Ingeniería",
+    "fecha": "2026-08-27",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-947",
+    "nombre": "Cineforo Facultad de Humanidades",
+    "fecha": "2026-06-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-948",
+    "nombre": "Foro USAC",
+    "fecha": "2026-07-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-949",
+    "nombre": "Exposición Facultad de Humanidades",
+    "fecha": "2026-11-15",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-950",
+    "nombre": "Torneo CUNOC",
+    "fecha": "2026-09-10",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-951",
+    "nombre": "Cineforo Facultad de Derecho",
+    "fecha": "2026-10-07",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-952",
+    "nombre": "Seminario Facultad de Medicina",
+    "fecha": "2026-01-04",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-953",
+    "nombre": "Concierto Facultad de Derecho",
+    "fecha": "2026-10-05",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-954",
+    "nombre": "Hackathon Auditorio Magno",
+    "fecha": "2026-01-05",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-955",
+    "nombre": "Concierto CUM",
+    "fecha": "2026-07-12",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-956",
+    "nombre": "Simposio Facultad de Humanidades",
+    "fecha": "2026-02-23",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-957",
+    "nombre": "Seminario Campus Central",
+    "fecha": "2026-09-09",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-958",
+    "nombre": "Taller Auditorio Magno",
+    "fecha": "2026-05-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-959",
+    "nombre": "Jornada Facultad de Derecho",
+    "fecha": "2026-09-24",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-960",
+    "nombre": "Jornada Facultad de Arquitectura",
+    "fecha": "2026-08-23",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-961",
+    "nombre": "Conferencia CUNOC",
+    "fecha": "2026-02-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-962",
+    "nombre": "Festival Campus Central",
+    "fecha": "2026-02-08",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-963",
+    "nombre": "Concierto Campus Central",
+    "fecha": "2026-12-06",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-964",
+    "nombre": "Seminario Facultad de Humanidades",
+    "fecha": "2026-05-14",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-965",
+    "nombre": "Jornada Campus Central",
+    "fecha": "2026-12-25",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-966",
+    "nombre": "Torneo Facultad de Arquitectura",
+    "fecha": "2026-08-20",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-967",
+    "nombre": "Conferencia Facultad de Derecho",
+    "fecha": "2026-03-11",
+    "estado": "cancelado"
+  },
+  {
+    "id": "evt-968",
+    "nombre": "Exposición Facultad de Ingeniería",
+    "fecha": "2026-03-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-969",
+    "nombre": "Foro Centro Cultural",
+    "fecha": "2026-06-10",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-970",
+    "nombre": "Charla Facultad de Arquitectura",
+    "fecha": "2026-04-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-971",
+    "nombre": "Foro Facultad de Humanidades",
+    "fecha": "2026-03-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-972",
+    "nombre": "Cineforo CUM",
+    "fecha": "2026-06-05",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-973",
+    "nombre": "Simposio CUNOC",
+    "fecha": "2026-01-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-974",
+    "nombre": "Hackathon Facultad de Arquitectura",
+    "fecha": "2026-03-17",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-975",
+    "nombre": "Seminario Facultad de Arquitectura",
+    "fecha": "2026-07-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-976",
+    "nombre": "Festival Facultad de Humanidades",
+    "fecha": "2026-05-14",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-977",
+    "nombre": "Taller USAC",
+    "fecha": "2026-07-27",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-978",
+    "nombre": "Charla Auditorio Magno",
+    "fecha": "2026-10-09",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-979",
+    "nombre": "Foro Facultad de Ingeniería",
+    "fecha": "2026-03-13",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-980",
+    "nombre": "Concierto Facultad de Derecho",
+    "fecha": "2026-03-08",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-981",
+    "nombre": "Congreso Facultad de Arquitectura",
+    "fecha": "2026-12-18",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-982",
+    "nombre": "Festival Facultad de Ingeniería",
+    "fecha": "2026-10-26",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-983",
+    "nombre": "Jornada Facultad de Ingeniería",
+    "fecha": "2026-01-12",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-984",
+    "nombre": "Seminario CUM",
+    "fecha": "2026-08-16",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-985",
+    "nombre": "Conferencia Facultad de Arquitectura",
+    "fecha": "2026-03-04",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-986",
+    "nombre": "Foro USAC",
+    "fecha": "2026-03-28",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-987",
+    "nombre": "Congreso Auditorio Magno",
+    "fecha": "2026-07-22",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-988",
+    "nombre": "Congreso CUM",
+    "fecha": "2026-08-07",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-989",
+    "nombre": "Seminario Facultad de Medicina",
+    "fecha": "2026-05-21",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-990",
+    "nombre": "Jornada Facultad de Medicina",
+    "fecha": "2026-01-18",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-991",
+    "nombre": "Exposición Facultad de Derecho",
+    "fecha": "2026-11-28",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-992",
+    "nombre": "Congreso Biblioteca Central",
+    "fecha": "2026-09-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-993",
+    "nombre": "Feria Campus Central",
+    "fecha": "2026-03-12",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-994",
+    "nombre": "Festival Biblioteca Central",
+    "fecha": "2026-05-08",
+    "estado": "inactivo"
+  },
+  {
+    "id": "evt-995",
+    "nombre": "Cineforo Biblioteca Central",
+    "fecha": "2026-01-10",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-996",
+    "nombre": "Cineforo Auditorio Magno",
+    "fecha": "2026-07-03",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-997",
+    "nombre": "Cineforo Centro Cultural",
+    "fecha": "2026-06-26",
+    "estado": "finalizado"
+  },
+  {
+    "id": "evt-998",
+    "nombre": "Charla Facultad de Arquitectura",
+    "fecha": "2026-07-18",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-999",
+    "nombre": "Concierto Facultad de Arquitectura",
+    "fecha": "2026-11-02",
+    "estado": "activo"
+  },
+  {
+    "id": "evt-1000",
+    "nombre": "Jornada Facultad de Humanidades",
+    "fecha": "2026-01-30",
+    "estado": "finalizado"
+  }
+]

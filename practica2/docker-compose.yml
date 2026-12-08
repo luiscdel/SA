@@ -1,0 +1,24 @@
+name: practica2
+
+services:
+  rust-api:
+    build:
+      context: .
+      dockerfile: rust-api/Dockerfile
+    image: grupo18/ticketera-rust:1.0.0
+    environment:
+      BIND_ADDR: 0.0.0.0:50051
+    ports:
+      - "${RUST_API_PORT:-50051}:50051"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/grpc_health_probe", "-addr=:50051"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
