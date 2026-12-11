@@ -1,0 +1,14 @@
+version: v2
+managed:
+  enabled: true
+  override:
+    - file_option: go_package_prefix
+      # Cambien por el módulo real de go.mod
+      value: https://github.com/AllVides/GRUPO18_SOFTWARE_AVANZADO_PROYECTO/fase1/gen/go
+plugins:
+  - local: protoc-gen-go
+    out: ../gen/go
+    opt: paths=source_relative
+  - local: protoc-gen-go-grpc
+    out: ../gen/go
+    opt: paths=source_relative

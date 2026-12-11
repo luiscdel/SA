@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+package ticketera.v1;
+
+import "google/protobuf/timestamp.proto";
+import "ticketera/v1/comun.proto";
+
+// Módulo Inventario: aforo por zona y reservas temporales.
+service InventarioService {
+  // Rol: comprador, organizador-staff, administrador.
+  rpc ObtenerDisponibilidad(ObtenerDisponibilidadRequest) returns (ObtenerDisponibilidadResponse);
+
+  // Rol: comprador, administrador.
+  // Idempotente por idempotency_key (por comprador). Publica ReservaCreada.
+  rpc ReservarAsiento(ReservarAsientoRequest) returns (ReservarAsientoResponse);
+}
+
+message ObtenerDisponibilidadRequest {
+  string evento_id = 1;
+}
+
+message ObtenerDisponibilidadResponse {
+  repeated ZonaDisponibilidad zonas = 1;
+}
+
+message ZonaDisponibilidad {
+  string zona_id = 1;
+  string nombre = 2;
+  int32 capacidad = 3;
+  int32 disponibles = 4; // capacidad - reservados - vendidos
+}
+
+message ReservarAsientoRequest {
+  string zona_id = 1;
+  int32 cantidad = 2;           // 1..MAX_CUPOS_POR_RESERVA
+  string idempotency_key = 3;   // obligatorio; el comprador sale del token, no del request
+}
+
+message ReservarAsientoResponse {
+  Reserva reserva = 1;
+}
+
+message Reserva {
+  string reserva_id = 1;
+  string zona_id = 2;
+  string evento_id = 3;
+  string comprador_id = 4;
+  int32 cantidad = 5;
+  EstadoReserva estado = 6;
+  google.protobuf.Timestamp expira_en = 7;
+  google.protobuf.Timestamp creada_en = 8;
+}

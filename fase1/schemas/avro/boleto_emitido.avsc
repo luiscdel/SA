@@ -1,0 +1,76 @@
+{
+  "type": "record",
+  "name": "BoletoEmitido",
+  "namespace": "ticketera.eventos",
+  "doc": "Notificaciones emitió el boleto con QR. Órdenes pasa a COMPLETADA.",
+  "fields": [
+    {
+      "name": "evento_id",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Id único del mensaje. Base de la idempotencia de consumidores."
+    },
+    {
+      "name": "correlation_id",
+      "type": "string",
+      "doc": "Id de correlación de la compra (gRPC -> outbox -> Kafka -> logs)."
+    },
+    {
+      "name": "ocurrido_en",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      },
+      "doc": "Momento del hecho, UTC."
+    },
+    {
+      "name": "boleto_id",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Id del boleto."
+    },
+    {
+      "name": "orden_id",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Agregado. Clave de partición."
+    },
+    {
+      "name": "comprador_id",
+      "type": "string",
+      "doc": "Dueño del boleto."
+    },
+    {
+      "name": "catalogo_evento_id",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Evento."
+    },
+    {
+      "name": "zona_id",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Zona."
+    },
+    {
+      "name": "cantidad",
+      "type": "int",
+      "doc": "Cupos que ampara el boleto."
+    },
+    {
+      "name": "codigo_qr",
+      "type": "string",
+      "doc": "Contenido codificado en el QR."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+syntax = "proto3";
+
+package ticketera.v1;
+
+import "google/protobuf/timestamp.proto";
+import "ticketera/v1/comun.proto";
+
+// Módulo Órdenes: crea la orden y expone la vista de la Saga.
+service OrdenesService {
+  // Rol: comprador, administrador.
+  // Una reserva solo puede tener una orden: repetir la llamada devuelve la existente.
+  rpc CrearOrden(CrearOrdenRequest) returns (CrearOrdenResponse);
+
+  // Rol: comprador (solo sus órdenes), organizador-staff (solo sus eventos), administrador.
+  rpc ConsultarOrden(ConsultarOrdenRequest) returns (ConsultarOrdenResponse);
+}
+
+message CrearOrdenRequest {
+  string reserva_id = 1;
+  MetodoPago metodo_pago = 2;
+  string idempotency_key = 3;
+}
+
+message MetodoPago {
+  // Solo datos de prueba. Nunca se recibe ni se guarda un número de tarjeta completo.
+  // El simulador decide por la terminación (ver ADR-0018).
+  string tarjeta_ultimos4 = 1;
+}
+
+message CrearOrdenResponse {
+  Orden orden = 1;
+}
+
+message ConsultarOrdenRequest {
+  string orden_id = 1;
+}
+
+message ConsultarOrdenResponse {
+  Orden orden = 1;
+}
+
+message Orden {
+  string orden_id = 1;
+  string reserva_id = 2;
+  string comprador_id = 3;
+  string evento_id = 4;
+  string zona_id = 5;
+  int32 cantidad = 6;
+  Monto monto = 7;
+  EstadoOrden estado = 8;
+  MotivoRechazo motivo_rechazo = 9; // solo si estado = RECHAZADA
+  Boleto boleto = 10;               // solo si estado = COMPLETADA
+  google.protobuf.Timestamp creada_en = 11;
+  google.protobuf.Timestamp actualizada_en = 12;
+}
+
+message Boleto {
+  string boleto_id = 1;
+  string codigo_qr = 2; // contenido codificado en el QR (ver contratos.md)
+  google.protobuf.Timestamp emitido_en = 3;
+}

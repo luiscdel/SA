@@ -1,0 +1,63 @@
+{
+  "type": "record",
+  "name": "ReservaExpirada",
+  "namespace": "ticketera.eventos",
+  "doc": "El job de expiración venció una reserva y devolvió los cupos. Órdenes cancela y Pagos descarta.",
+  "fields": [
+    {
+      "name": "evento_id",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Id único del mensaje. Base de la idempotencia de consumidores."
+    },
+    {
+      "name": "correlation_id",
+      "type": "string",
+      "doc": "Id de correlación de la compra (gRPC -> outbox -> Kafka -> logs)."
+    },
+    {
+      "name": "ocurrido_en",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      },
+      "doc": "Momento del hecho, UTC."
+    },
+    {
+      "name": "reserva_id",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Agregado. Clave de partición."
+    },
+    {
+      "name": "zona_id",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Zona liberada."
+    },
+    {
+      "name": "comprador_id",
+      "type": "string",
+      "doc": "Dueño de la reserva."
+    },
+    {
+      "name": "cantidad",
+      "type": "int",
+      "doc": "Cupos devueltos."
+    },
+    {
+      "name": "expiro_en",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      },
+      "doc": "Vencimiento original de la reserva."
+    }
+  ]
+}

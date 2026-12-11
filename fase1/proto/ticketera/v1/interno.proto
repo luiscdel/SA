@@ -1,0 +1,41 @@
+syntax = "proto3";
+
+package ticketera.v1;
+
+import "ticketera/v1/comun.proto";
+import "ticketera/v1/inventario.proto";
+
+// Contratos de USO INTERNO entre módulos (ADR-0017).
+// No son parte de la API pública del enunciado. Se sirven por una conexión
+// en memoria (bufconn) dentro del monolito, sin interceptor de autenticación,
+// y NO se registran en el listener público.
+// Cada consumidor define su propio puerto en aplicacion/ y su adaptador llama a estos RPC.
+
+service InventarioInterno {
+  // Usado por Órdenes en CrearOrden para validar la reserva.
+  rpc ObtenerReserva(ObtenerReservaRequest) returns (ObtenerReservaResponse);
+}
+
+message ObtenerReservaRequest {
+  string reserva_id = 1;
+}
+
+message ObtenerReservaResponse {
+  Reserva reserva = 1;
+}
+
+service CatalogoInterno {
+  // Usado por Órdenes en CrearOrden para congelar el precio de la zona.
+  rpc ObtenerZona(ObtenerZonaRequest) returns (ObtenerZonaResponse);
+}
+
+message ObtenerZonaRequest {
+  string zona_id = 1;
+}
+
+message ObtenerZonaResponse {
+  string zona_id = 1;
+  string evento_id = 2;
+  string nombre = 3;
+  Monto precio = 4;
+}
