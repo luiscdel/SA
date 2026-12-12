@@ -1,0 +1,14 @@
+version: v2
+modules:
+  - path: .
+lint:
+  use:
+    - STANDARD
+  except:
+    - PACKAGE_VERSION_SUFFIX
+    # Los servicios internos (InventarioInterno, CatalogoInterno) no son API pública;
+    # se mantienen sin sufijo por claridad (ver roadmap 0.1).
+    - SERVICE_SUFFIX
+breaking:
+  use:
+    - FILE

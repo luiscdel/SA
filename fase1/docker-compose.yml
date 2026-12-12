@@ -1,0 +1,255 @@
+# Ticketera Fase 1: monolito modular + PostgreSQL + Kafka (KRaft) + Schema Registry + Redis + Keycloak
+# Un solo comando:  docker compose up --build
+# Reinicio limpio:  docker compose down -v && docker compose up --build
+
+services:
+  # ---------------------------------------------------------------- PostgreSQL
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    ports:
+      - 5432:5432
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-postgres}
+      PGDATA: /var/lib/postgresql/data/pgdata
+      #moar vars
+      KC_DB_NAME: ${KC_DB_NAME}
+      KC_DB_USERNAME: ${KC_DB_USERNAME}
+      KC_DB_PASSWORD: ${KC_DB_PASSWORD}
+      TICKET_DB_NAME: ${TICKET_DB_NAME}
+      TICKET_USERNAME: ${TICKET_USERNAME}
+      TICKET_PASSWORD: ${TICKET_PASSWORD}
+      REPORTE_DB_NAME: ${REPORTE_DB_NAME}
+      REPORTE_USERNAME: ${REPORTE_USERNAME}
+      REPORTE_PASSWORD: ${REPORTE_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Scripts de inicio (solo corren con el volumen vacío). 99-ticketera-esquemas.sh crea los 5 esquemas.
+      - ./deploy/postgres/:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - tiketera
+
+  # ---------------------------------------------------------------- Keycloak
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.2
+    restart: unless-stopped
+    environment:
+      KC_DB: postgres
+      KC_DB_NAME: ${KC_DB_NAME}
+      KC_DB_USERNAME: ${KC_DB_USERNAME}
+      KC_DB_PASSWORD: ${KC_DB_PASSWORD}
+      KC_DB_URL: ${KC_DB_URL:-jdbc:postgresql://db:5432/${KC_DB_NAME}}
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KC_BOOTSTRAP_ADMIN_USERNAME:-admin}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KC_BOOTSTRAP_ADMIN_PASSWORD:-admin}
+      KC_HTTP_ENABLED: "true"
+      # Define el `iss` de los tokens. El monolito debe esperar exactamente este valor.
+      KC_HOSTNAME: ${KC_HOSTNAME:-http://localhost:8080}
+      KC_HEALTH_ENABLED: "true"
+      WEB_REDIRECT_URI: ${WEB_REDIRECT_URI:-http://localhost:3000/*}
+      POSTMAN_CALLBACK_URI: ${POSTMAN_CALLBACK_URI:-https://oauth.pstmn.io/v1/callback}
+      WEB_ORIGIN: ${WEB_ORIGIN:-http://localhost:3000}
+      # El realm todavía referencia este secreto (client servicio-reportes). Ya no es obligatorio.
+      REPORTE_CLIENT_SECRET: ${REPORTE_CLIENT_SECRET:-secreto-dev-no-usado}
+    ports:
+      - 8080:8080
+    volumes:
+      - ./deploy/keycloak/realm-config.json:/opt/keycloak/data/import/realm-config.json:ro
+    command: ["start-dev", "--import-realm"]
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - |
+          bash -c 'exec 3<>/dev/tcp/127.0.0.1/9000; printf "GET /health/ready HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n" >&3; IFS= read -r status <&3; [[ "$$status" == *" 200 "* ]]'
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - tiketera
+
+  # ---------------------------------------------------------------- Redis
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    # Sin persistencia a propósito: la idempotencia no debe depender de Redis (ADR-0010).
+    # Prueba de caos: `docker compose exec redis redis-cli FLUSHALL`
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports:
+      - 6379:6379
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping | grep -q PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - tiketera
+
+  # ---------------------------------------------------------------- Kafka (KRaft, sin ZooKeeper)
+  kafka:
+    image: apache/kafka:3.9.0
+    restart: unless-stopped
+    ports:
+      - 29092:29092 # acceso desde tu máquina (localhost:29092)
+    environment:
+      CLUSTER_ID: ${KAFKA_CLUSTER_ID:-MkU3OEVBNTcwNTJENDM2Qk}
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: INTERNAL://:9092,EXTERNAL://:29092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:9092,EXTERNAL://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      # Los tópicos los crea kafka-init; si falta alguno, que falle a la vista y no se cree solo.
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+    volumes:
+      - kafkadata:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 > /dev/null 2>&1"]
+      interval: 10s
+      timeout: 10s
+      retries: 15
+      start_period: 20s
+    networks:
+      - tiketera
+
+  # Contenedor de un solo uso: crea los 6 tópicos de eventos y las 4 DLQ
+  kafka-init:
+    image: apache/kafka:3.9.0
+    restart: "no"
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+    volumes:
+      - ./deploy/kafka/crear-topicos.sh:/init/crear-topicos.sh:ro
+    entrypoint: ["/bin/sh", "/init/crear-topicos.sh"]
+    depends_on:
+      kafka:
+        condition: service_healthy
+    networks:
+      - tiketera
+
+  # ---------------------------------------------------------------- Schema Registry
+  schema-registry:
+    image: confluentinc/cp-schema-registry:7.7.1
+    restart: unless-stopped
+    ports:
+      - 8081:8081
+    environment:
+      SCHEMA_REGISTRY_HOST_NAME: schema-registry
+      SCHEMA_REGISTRY_LISTENERS: http://0.0.0.0:8081
+      SCHEMA_REGISTRY_KAFKASTORE_BOOTSTRAP_SERVERS: kafka:9092
+      SCHEMA_REGISTRY_SCHEMA_COMPATIBILITY_LEVEL: backward # ADR-0012
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8081/subjects > /dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 15s
+    depends_on:
+      kafka:
+        condition: service_healthy
+    networks:
+      - tiketera
+
+  # Contenedor de un solo uso: registra los 6 esquemas .avsc (subject = <tópico>-value)
+  schemas-init:
+    image: python:3.12-alpine
+    restart: "no"
+    environment:
+      SCHEMA_REGISTRY_URL: http://schema-registry:8081
+      SCHEMAS_DIR: /schemas
+    volumes:
+      - ./schemas/avro:/schemas:ro
+      - ./deploy/schema-registry/registrar_esquemas.py:/init/registrar_esquemas.py:ro
+    command: ["python", "/init/registrar_esquemas.py"]
+    depends_on:
+      schema-registry:
+        condition: service_healthy
+    networks:
+      - tiketera
+
+  # ---------------------------------------------------------------- Monolito (Go)
+  monolito:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ticketera-monolito
+    pull_policy: build # Siempre construye la imagen localmente
+    restart: unless-stopped
+    ports:
+      - 50051:50051 # gRPC
+    environment:
+      TICKETERA_GRPC_ADDR: ${TICKETERA_GRPC_ADDR:-:50051}
+      TICKETERA_LOG_LEVEL: ${TICKETERA_LOG_LEVEL:-info}
+      # PostgreSQL (campos separados para no depender del escape de caracteres en una URL)
+      TICKETERA_DB_HOST: db
+      TICKETERA_DB_PORT: "5432"
+      TICKETERA_DB_NAME: ${TICKET_DB_NAME}
+      TICKETERA_DB_USER: ${TICKET_USERNAME}
+      TICKETERA_DB_PASSWORD: ${TICKET_PASSWORD}
+      # Kafka + Schema Registry + Redis (nombres de servicio dentro de la red de Docker)
+      TICKETERA_KAFKA_BROKERS: kafka:9092
+      TICKETERA_SCHEMA_REGISTRY_URL: http://schema-registry:8081
+      TICKETERA_REDIS_ADDR: redis:6379
+      # Keycloak: el issuer debe ser IGUAL al `iss` del token (usa KC_HOSTNAME);
+      # las claves se descargan por la URL interna.
+      TICKETERA_OIDC_ISSUER: ${TICKETERA_OIDC_ISSUER:-${KC_HOSTNAME:-http://localhost:8080}/realms/ticketera}
+      TICKETERA_OIDC_JWKS_URL: ${TICKETERA_OIDC_JWKS_URL:-http://keycloak:8080/realms/ticketera/protocol/openid-connect/certs}
+      TICKETERA_OIDC_AUDIENCE: ${TICKETERA_OIDC_AUDIENCE:-ticketera-api}
+      # Reglas de negocio ajustables (ADR-0007, ADR-0016, ADR-0018)
+      TICKETERA_RESERVA_TTL: ${TICKETERA_RESERVA_TTL:-10m}
+      TICKETERA_EXPIRACION_INTERVALO: ${TICKETERA_EXPIRACION_INTERVALO:-30s}
+      TICKETERA_MAX_CUPOS_POR_RESERVA: ${TICKETERA_MAX_CUPOS_POR_RESERVA:-6}
+      TICKETERA_PAGO_MARGEN_VENCIMIENTO: ${TICKETERA_PAGO_MARGEN_VENCIMIENTO:-30s}
+      TICKETERA_PAGOS_MODO: ${TICKETERA_PAGOS_MODO:-reglas} # reglas | aprobar | rechazar | aleatorio
+      TICKETERA_PAGOS_LATENCIA_MS: ${TICKETERA_PAGOS_LATENCIA_MS:-0}
+      TICKETERA_OUTBOX_INTERVALO: ${TICKETERA_OUTBOX_INTERVALO:-500ms}
+    healthcheck:
+      # La imagen no tiene shell: el binario implementa el subcomando `healthcheck`
+      # (llama a grpc.health.v1 en localhost y sale con 0 o 1).
+      test: ["CMD", "/monolito", "healthcheck"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+#      schema-registry:
+#        condition: service_healthy
+#      keycloak:
+#        condition: service_healthy
+#      kafka-init:
+#        condition: service_completed_successfully
+#      schemas-init:
+#        condition: service_completed_successfully
+    networks:
+      - tiketera
+
+volumes:
+  pgdata:
+  kafkadata:
+
+networks:
+  tiketera:
+    name: "fase1"
+    driver: bridge

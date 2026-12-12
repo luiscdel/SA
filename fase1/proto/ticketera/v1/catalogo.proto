@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package ticketera.v1;
+
+import "google/protobuf/timestamp.proto";
+import "ticketera/v1/comun.proto";
+
+// Módulo Catálogo: eventos, lugares, fechas y precios por zona.
+service CatalogoService {
+  // Rol: comprador, organizador-staff, administrador.
+  rpc ListarEventos(ListarEventosRequest) returns (ListarEventosResponse);
+}
+
+message ListarEventosRequest {
+  int32 tamano_pagina = 1;  // 0 = valor por defecto del servidor
+  string pagina_token = 2;
+}
+
+message ListarEventosResponse {
+  repeated Evento eventos = 1;
+  string siguiente_pagina_token = 2; // vacío si no hay más páginas
+}
+
+message Evento {
+  string evento_id = 1;
+  string nombre = 2;
+  Lugar lugar = 3;
+  repeated Fecha fechas = 4;
+  repeated ZonaPrecio zonas = 5;
+}
+
+message Lugar {
+  string lugar_id = 1;
+  string nombre = 2;
+  string ciudad = 3;
+}
+
+message Fecha {
+  google.protobuf.Timestamp inicio = 1;
+  google.protobuf.Timestamp fin = 2;
+}
+
+message ZonaPrecio {
+  string zona_id = 1;
+  string nombre = 2;
+  Monto precio = 3; // precio por cupo
+}

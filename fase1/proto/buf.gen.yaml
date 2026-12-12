@@ -1,0 +1,15 @@
+version: v2
+clean: true
+managed:
+  enabled: true
+  override:
+    - file_option: go_package_prefix
+      # Import path real del módulo (sin esquema https://). Debe coincidir con go.mod.
+      value: github.com/AllVides/GRUPO18_SOFTWARE_AVANZADO_PROYECTO/fase1/gen/go
+plugins:
+  - local: protoc-gen-go
+    out: ../gen/go
+    opt: paths=source_relative
+  - local: protoc-gen-go-grpc
+    out: ../gen/go
+    opt: paths=source_relative
